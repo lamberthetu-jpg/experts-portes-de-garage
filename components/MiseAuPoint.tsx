@@ -249,7 +249,10 @@ export default function MiseAuPoint() {
 
       <footer className="bg-neutral-900 py-8 text-center text-sm text-white/60">
         <p className="font-semibold text-white/80">Experts Portes de Garage</p>
-        <p className="mt-1">Granby, Québec · NEQ {LANDING.neq}</p>
+        <p className="mt-1">
+          Granby, Québec · NEQ {LANDING.neq}
+          {LANDING.rbq && <> · Licence RBQ {LANDING.rbq}</>}
+        </p>
         <p className="mt-1">
           <a href={PHONE_HREF} className="hover:text-white">{PHONE_DISPLAY}</a>
           {" · "}

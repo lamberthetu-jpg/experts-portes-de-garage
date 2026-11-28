@@ -1,7 +1,7 @@
 import Link from "next/link";
 import PlanifierButton from "@/components/PlanifierButton";
 import CopyrightYear from "@/components/CopyrightYear";
-import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/config";
+import { PHONE_DISPLAY, PHONE_HREF, NEQ, RBQ_TEXTE } from "@/lib/config";
 
 const serviceLinks = [
   { href: "/reparation-urgente-de-porte-de-garage", label: "Réparation urgente 24/7" },
@@ -161,7 +161,11 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10 py-5 text-center text-xs text-gray-400">
-        © <CopyrightYear /> Experts Portes de Garage. Tous droits réservés.
+        <p>
+          NEQ {NEQ}
+          {RBQ_TEXTE && <> · {RBQ_TEXTE}</>}
+        </p>
+        <p className="mt-1">© <CopyrightYear /> Experts Portes de Garage. Tous droits réservés.</p>
       </div>
     </footer>
   );

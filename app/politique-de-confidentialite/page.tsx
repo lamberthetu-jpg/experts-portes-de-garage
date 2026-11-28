@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/config";
+import { PHONE_DISPLAY, PHONE_HREF, NEQ, RBQ } from "@/lib/config";
 
 export const metadata: Metadata = {
   title: "Politique de confidentialité | Experts Portes de Garage",
@@ -28,7 +28,7 @@ export default function PolitiqueConfidentialite() {
       <Section titre="Qui sommes-nous">
         <p>
           Experts Portes de Garage est une entreprise individuelle de Granby (Québec), exploitée par Lambert Hétu
-          (NEQ 2281545188). Elle répare et entretient des portes de garage résidentielles.
+          (NEQ {NEQ}{RBQ && <>, licence RBQ {RBQ}</>}). Elle répare et entretient des portes de garage résidentielles.
         </p>
         <p>
           La personne responsable de la protection des renseignements personnels est Lambert Hétu. Pour toute question

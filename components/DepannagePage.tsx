@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { PHONE_DISPLAY, PHONE_HREF, EMAIL, OWNER_NAME } from "@/lib/config";
+import { PHONE_DISPLAY, PHONE_HREF, EMAIL, OWNER_NAME, RBQ_TEXTE } from "@/lib/config";
+import LicenceRbq from "@/components/LicenceRbq";
 import RappelForm from "@/components/RappelForm";
 import FaqAccordion from "@/components/FaqAccordion";
 import AvisGoogle from "@/components/AvisGoogle";
@@ -85,6 +86,11 @@ export default function DepannagePage() {
           <a href="#rappel" className="mt-3 block text-sm font-semibold text-white/80 underline underline-offset-4">
             Pas le temps de parler? Je vous rappelle.
           </a>
+          {RBQ_TEXTE && (
+            <div className="mt-4">
+              <LicenceRbq />
+            </div>
+          )}
 
           <p className="mx-auto mt-6 max-w-md rounded-xl border border-brand/60 bg-brand/10 px-4 py-3 text-sm font-bold text-white">
             Si je ne suis pas capable de réparer votre porte, vous ne payez rien.

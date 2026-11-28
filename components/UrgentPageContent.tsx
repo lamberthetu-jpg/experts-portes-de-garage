@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect } from "react";
-import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/config";
+import { PHONE_DISPLAY, PHONE_HREF, RBQ_TEXTE } from "@/lib/config";
+import LicenceRbq from "@/components/LicenceRbq";
 import Image from "next/image";
 import Link from "next/link";
 import PlanifierButton from "@/components/PlanifierButton";
@@ -100,6 +101,11 @@ export default function UrgentPageContent() {
                 </svg>
                 Appeler maintenant : {PHONE_DISPLAY}
               </a>
+              {RBQ_TEXTE && (
+                <div className="mt-4">
+                  <LicenceRbq />
+                </div>
+              )}
             </div>
 
             {/* Right — booking card */}

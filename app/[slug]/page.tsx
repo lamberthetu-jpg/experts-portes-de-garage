@@ -8,7 +8,8 @@ import Link from "next/link";
 import PlanifierButton from "@/components/PlanifierButton";
 import ReviewsSection from "@/components/ReviewsSection";
 import FaqAccordion from "@/components/FaqAccordion";
-import { PHONE_DISPLAY, PHONE_HREF, BUSINESS_NAME, EMAIL } from "@/lib/config";
+import { PHONE_DISPLAY, PHONE_HREF, BUSINESS_NAME, EMAIL, RBQ_TEXTE } from "@/lib/config";
+import LicenceRbq from "@/components/LicenceRbq";
 import { pageSchema, jsonLdString } from "@/lib/schema";
 import BarreAppelMobile from "@/components/BarreAppelMobile";
 
@@ -251,6 +252,11 @@ export default async function SlugPage(props: PageProps<"/[slug]">) {
                 >
                   Urgence 24/7 : {PHONE_DISPLAY}
                 </a>
+              )}
+              {isCityPage && RBQ_TEXTE && (
+                <div className="mt-4">
+                  <LicenceRbq />
+                </div>
               )}
             </div>
 

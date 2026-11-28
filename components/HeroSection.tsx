@@ -1,6 +1,7 @@
 import Image from "next/image";
 import PlanifierButton from "@/components/PlanifierButton";
-import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/config";
+import { PHONE_DISPLAY, PHONE_HREF, RBQ_TEXTE } from "@/lib/config";
+import LicenceRbq from "@/components/LicenceRbq";
 
 export default function HeroSection() {
   const services = [
@@ -95,6 +96,11 @@ export default function HeroSection() {
                 {PHONE_DISPLAY}
               </a>
             </div>
+            {RBQ_TEXTE && (
+              <div className="mt-4 flex justify-center lg:justify-start">
+                <LicenceRbq ton="clair" />
+              </div>
+            )}
           </div>
 
           {/* RIGHT — Services card */}

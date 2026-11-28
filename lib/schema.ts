@@ -39,6 +39,7 @@ import {
   EMAIL,
   GOOGLE_PROFILE_URL,
   NEQ,
+  RBQ,
   OWNER_NAME,
 } from "@/lib/config";
 import { LANDING } from "@/lib/landing-granby";
@@ -119,11 +120,23 @@ export const businessSchema = {
   currenciesAccepted: "CAD",
   paymentAccepted: "Comptant, virement Interac",
   priceRange: "$$",
-  identifier: {
-    "@type": "PropertyValue",
-    name: "NEQ",
-    value: NEQ,
-  },
+  identifier: [
+    {
+      "@type": "PropertyValue",
+      name: "NEQ",
+      value: NEQ,
+    },
+    ...(RBQ
+      ? [
+          {
+            "@type": "PropertyValue",
+            name: "Licence RBQ",
+            propertyID: "Régie du bâtiment du Québec",
+            value: RBQ,
+          },
+        ]
+      : []),
+  ],
   founder: {
     "@type": "Person",
     name: OWNER_NAME,

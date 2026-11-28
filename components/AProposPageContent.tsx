@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, type ReactNode } from "react";
-import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/config";
+import { PHONE_DISPLAY, PHONE_HREF, NEQ, RBQ_TEXTE } from "@/lib/config";
 import Image from "next/image";
 import Link from "next/link";
 import PlanifierButton from "@/components/PlanifierButton";
@@ -202,6 +202,10 @@ export default function AProposPageContent() {
               </div>
             ))}
           </div>
+          <p className="mt-8 text-center text-sm text-white/70">
+            Entreprise enregistrée au Québec, NEQ {NEQ}
+            {RBQ_TEXTE && <>, {RBQ_TEXTE.replace("Licence", "licence")}</>}.
+          </p>
         </div>
       </section>
 

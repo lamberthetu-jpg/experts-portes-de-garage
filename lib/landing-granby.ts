@@ -10,6 +10,8 @@
  * ─────────────────────────────────────────────────────────────────────────
  */
 
+import { RBQ } from "@/lib/config";
+
 export const LANDING = {
   /** Disponibilité réelle, en phrase complète (affichée sous les boutons du hero). null = masquée. */
   heuresReponse: "Urgences en tout temps, 7 jours sur 7" as string | null, // phrase complète, affichée telle quelle
@@ -19,6 +21,9 @@ export const LANDING = {
 
   /** Numéro d'entreprise du Québec. */
   neq: "2281545188",
+
+  /** Licence RBQ : vient de `lib/config.ts` (une seule source). null = masquée. */
+  rbq: RBQ,
 
   /**
    * Lien de prise de rendez-vous en ligne (Google Calendar / Calendly).

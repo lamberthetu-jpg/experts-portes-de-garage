@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/config";
+import LicenceRbq from "@/components/LicenceRbq";
 import { LANDING } from "@/lib/landing-granby";
 import UrgenceCartes from "@/components/UrgenceCartes";
 
@@ -80,6 +81,7 @@ export default function UrgenceNuitPage() {
             <div className="mt-9">
               <BoutonAppel cta="hero" />
             </div>
+            {LANDING.rbq && <LicenceRbq className="mt-5" />}
             <p className="mt-6 text-sm text-white/60">
               Granby, Bromont, Cowansville, Waterloo et {LANDING.rayonKm} km autour
             </p>

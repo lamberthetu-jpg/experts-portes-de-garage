@@ -2,6 +2,7 @@ import Image from "next/image";
 import RappelForm, { type SourceRappel } from "@/components/RappelForm";
 import AvisGoogle from "@/components/AvisGoogle";
 import CartesIllustrees from "@/components/CartesIllustrees";
+import LicenceRbq from "@/components/LicenceRbq";
 import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/config";
 import { LANDING, prix } from "@/lib/landing-granby";
 
@@ -131,7 +132,9 @@ export default function LandingService({ contenu: c }: { contenu: ContenuLanding
               </a>
             </div>
 
-            <p className="mt-9 flex flex-wrap gap-x-3 gap-y-1 text-[13px] text-white/60">
+            {LANDING.rbq && <LicenceRbq className="mt-6" />}
+
+            <p className={`${LANDING.rbq ? "mt-6" : "mt-9"} flex flex-wrap gap-x-3 gap-y-1 text-[13px] text-white/60`}>
               {LANDING.heuresReponse && (
                 <>
                   <span>{LANDING.heuresReponse}</span>
@@ -364,7 +367,8 @@ export default function LandingService({ contenu: c }: { contenu: ContenuLanding
               vous dis honnêtement ce qui peut attendre et ce qui ne peut pas.
             </p>
             <p className="mt-4 text-sm text-gray-500">
-              Entreprise enregistrée au Québec, NEQ {LANDING.neq}.
+              Entreprise enregistrée au Québec, NEQ {LANDING.neq}
+              {LANDING.rbq && <>, licence RBQ {LANDING.rbq}</>}.
             </p>
           </div>
         </div>
@@ -427,7 +431,10 @@ export default function LandingService({ contenu: c }: { contenu: ContenuLanding
       {/* ── Pied de page légal ─────────────────────────────────────────── */}
       <footer className="bg-neutral-900 py-8 text-center text-sm text-white/60">
         <p className="font-semibold text-white/80">Experts Portes de Garage</p>
-        <p className="mt-1">Granby, Québec · NEQ {LANDING.neq}</p>
+        <p className="mt-1">
+          Granby, Québec · NEQ {LANDING.neq}
+          {LANDING.rbq && <> · Licence RBQ {LANDING.rbq}</>}
+        </p>
         <p className="mt-1">
           <a href={PHONE_HREF} className="hover:text-white">{PHONE_DISPLAY}</a>
         </p>

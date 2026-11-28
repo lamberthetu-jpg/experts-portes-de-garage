@@ -9,8 +9,9 @@
  *
  * **Uniquement des faits verifiables.** Pas de « techniciens certifies »,
  * pas d'annees d'experience inventees, pas de note d'avis. Lambert
- * travaille seul et n'a pas encore sa licence RBQ : ce qui est ecrit ici
- * doit rester vrai le jour ou un client le verifie.
+ * travaille seul. Sa licence RBQ vient de `RBQ` dans `lib/config.ts` et
+ * n'apparait que si elle est entree : ce qui est ecrit ici doit rester
+ * vrai le jour ou un client le verifie.
  *
  * Les prix viennent de `lib/landing-granby.ts`, les villes aussi, pour
  * qu'il n'existe jamais deux versions de la verite.
@@ -23,6 +24,8 @@ import {
   EMAIL,
   OWNER_NAME,
   NEQ,
+  RBQ,
+  RBQ_REGISTRE_URL,
   GOOGLE_PROFILE_URL,
 } from "@/lib/config";
 import { SITE_URL } from "@/lib/schema";
@@ -69,7 +72,7 @@ export function GET() {
 - Fiche Google : ${GOOGLE_PROFILE_URL}
 - Propriétaire : ${OWNER_NAME}
 - Entreprise individuelle immatriculée au Québec, NEQ ${NEQ}
-- Langue de service : français, anglais possible
+${RBQ ? `- Licence de la Régie du bâtiment du Québec (RBQ) : ${RBQ}, vérifiable au registre public de la RBQ (${RBQ_REGISTRE_URL})\n` : ""}- Langue de service : français, anglais possible
 
 ## Ce qui distingue cette entreprise
 

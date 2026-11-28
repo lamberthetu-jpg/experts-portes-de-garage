@@ -40,10 +40,14 @@ export const NEQ = "2281545188";
 export const RBQ: string | null = "5886-4133-01";
 
 /**
- * Recherche officielle au registre des licences de la RBQ. Le site est une
- * application : pas de lien direct vers une fiche, le client y tape le numero.
+ * La fiche officielle du détenteur au registre de la RBQ (licence, statut
+ * « Valide », catégories), construite depuis `RBQ` sans les tirets.
+ * La page de recherche (/Recherche) affiche « Page inexistante » : on lie
+ * la fiche directe. null tant que la licence n'est pas entrée.
  */
-export const RBQ_REGISTRE_URL = "https://www.pes.rbq.gouv.qc.ca/RegistreLicences/Recherche";
+export const RBQ_REGISTRE_URL: string | null = RBQ
+  ? `https://www.pes.rbq.gouv.qc.ca/RegistreLicences/FicheDetenteur/${RBQ.replace(/\D/g, "")}?mode=Entreprise`
+  : null;
 
 /** « Licence RBQ 5xxx-xxxx-xx », ou null si la licence n'est pas encore entree. */
 export const RBQ_TEXTE: string | null = RBQ ? `Licence RBQ ${RBQ}` : null;

@@ -15,7 +15,7 @@ export default function LicenceRbq({
   ton?: "sombre" | "clair";
   className?: string;
 }) {
-  if (!RBQ_TEXTE) return null;
+  if (!RBQ_TEXTE || !RBQ_REGISTRE_URL) return null;
   const couleurs =
     ton === "sombre"
       ? "border-white/20 bg-white/10 text-white/90 hover:bg-white/15 hover:text-white"

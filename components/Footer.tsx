@@ -35,7 +35,7 @@ const villeLinks = [
   { href: "/portes-de-garage-saint-cesaire", label: "Saint-Césaire" },
   { href: "/portes-de-garage-saint-hyacinthe", label: "Saint-Hyacinthe" },
   { href: "/portes-de-garage-saint-alphonse-de-granby", label: "Saint-Alphonse-de-Granby" },
-  { href: "/portes-de-garage-ange-gardien", label: "Ange-Gardien" },
+  { href: "/portes-de-garage-saint-pie", label: "Saint-Pie" },
 ];
 
 const blogLinks = [

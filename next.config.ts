@@ -23,6 +23,27 @@ const nextConfig: NextConfig = {
         destination: "/",
         permanent: true,
       }))
+      .concat(
+        // 10 déc. 2026 (lot 2) : villages dans la zone, mais sans aucune job faite.
+        // Leurs pages ne différaient que par le nom : Google les voit comme du
+        // remplissage. On les remettra le jour où on aura une vraie job à raconter.
+        [
+          "ange-gardien",
+          "saint-dominique",
+          "brigham",
+          "east-farnham",
+          "lawrenceville",
+          "saint-joachim-de-shefford",
+          "saint-valerien-de-milton",
+          "stukely-sud",
+          "upton",
+          "warden",
+        ].map((ville) => ({
+          source: `/portes-de-garage-${ville}`,
+          destination: "/reparation-porte-garage-granby",
+          permanent: true,
+        })),
+      )
       .concat([
         // Deux pages Granby se faisaient concurrence sur Google (19 nov. 2026) :
         // on garde la page d'atterrissage, plus complète.

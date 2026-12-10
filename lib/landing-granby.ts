@@ -59,7 +59,7 @@ export const LANDING = {
   },
 
   /**
-   * Vrais avis Google seulement (fiche relue le 10 nov. 2026 : 30 avis, 5,0/5).
+   * Vrais avis Google seulement (fiche relue le 10 déc. 2026 : 41 avis, 5,0/5; les 11 du 10 nov. au 10 déc. ajoutés).
    * Plus récent en premier. Un avis sans texte (étoiles seulement) a texte vide :
    * il compte dans la note mais n'a pas de carte.
    * Prénom + initiale, pas de ville (les avis Google ne la donnent pas).
@@ -67,6 +67,72 @@ export const LANDING = {
    * N'invente jamais d'avis : c'est illégal et ça se retourne contre toi.
    */
   avis: [
+    {
+      prenom: "Jade F.",
+      ville: "",
+      etoiles: 5,
+      texte: "",
+    },
+    {
+      prenom: "Marie-Andrée L.",
+      ville: "",
+      etoiles: 5,
+      texte: "Très bon service, les deux sympathiques techniciens ont rapidement identifié le problème et l’ont réparé sans problème. Je ne connaissais pas bien le fonctionnement de mon ouvre-porte mais ils m’ont gentiment tout expliqué!  Merci!",
+    },
+    {
+      prenom: "Pierre M.",
+      ville: "",
+      etoiles: 5,
+      texte: "Excellent travail, très minutieux et fait rapidement. À référer !",
+    },
+    {
+      prenom: "Ghislain L.",
+      ville: "",
+      etoiles: 5,
+      texte: "Très bon service.mer i",
+    },
+    {
+      prenom: "Alain T.",
+      ville: "",
+      etoiles: 5,
+      texte: "Super job on ne peut pas demander mieux",
+    },
+    {
+      prenom: "Serge B.",
+      ville: "",
+      etoiles: 5,
+      texte: "Très bon service bonne explication et vraiment pas cher pour un entretien je le conseille à tout monde. PS: Ils font même des réparations",
+    },
+    {
+      prenom: "Patrick B.",
+      ville: "",
+      etoiles: 5,
+      texte: "Super service!!! Courtois et professionnel!!! Merci Lambert!!",
+    },
+    {
+      prenom: "Micaël L.",
+      ville: "",
+      etoiles: 5,
+      texte: "De Marieville, ce sont des professionnels. Ils ont de bons conseil et sont vraiment sympathique. Ma porte de garage est comme neuve!",
+    },
+    {
+      prenom: "Michel C.",
+      ville: "",
+      etoiles: 5,
+      texte: "C'est une jeune entreprise  qui a l'air sérieuse et responsable. Je demeure à St-Théodore d'Acton c'est quand-même environ 30 à 45 minutes. Je suis très satisfait. Merci pour le bon service. À recommander...",
+    },
+    {
+      prenom: "Jacques O.",
+      ville: "",
+      etoiles: 5,
+      texte: "TRAVAUX EXÉCUTÉS AVEC MINUTIES , LAMBERT UN GARS DE PAROLE. JE RECOMMANDE VRAIMENT! Jacques",
+    },
+    {
+      prenom: "Pascale C.",
+      ville: "",
+      etoiles: 5,
+      texte: "Super service et vont au delà de la réparation pour assurer un bon fonctionnement à long terme. Bravo!",
+    },
     {
       prenom: "Bryan",
       ville: "",

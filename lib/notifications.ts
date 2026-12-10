@@ -181,7 +181,7 @@ export function buildClientEmailHtml(data: BookingPayload, pdfAttached?: boolean
       priceSection = `
         <div style="margin: 24px 0; background: #f9fafb; border-radius: 8px; padding: 16px 20px;">
           <p style="margin: 0 0 6px; font-size: 13px; font-weight: 700; color: #DC2626; text-transform: uppercase; letter-spacing: 0.5px;">💰 Estimation</p>
-          <p style="margin: 0; font-size: 14px; color: #6b7280;">Le prix des joints latéraux dépend de la couleur choisie — notre technicien vous confirmera le montant exact lors du rendez-vous.</p>
+          <p style="margin: 0; font-size: 14px; color: #6b7280;">Le prix des joints latéraux dépend de la couleur choisie. Notre technicien vous confirmera le montant exact lors du rendez-vous.</p>
         </div>`;
     } else if (subtotal > 0) {
       const rows = measurableSeals.map((id) => {
@@ -237,9 +237,8 @@ export function buildClientEmailHtml(data: BookingPayload, pdfAttached?: boolean
       </div>
       <div style="background: #fff; padding: 28px; border: 1px solid #e5e7eb; border-top: none; border-radius: 0 0 8px 8px;">
         <p style="font-size: 15px; line-height: 1.7; color: #1a1a1a;">
-          Merci d'avoir choisi <strong>Experts Portes de Garage</strong>. Nous avons bien reçu votre demande —
-          <strong>nous vous contacterons sous peu pour planifier le rendez-vous</strong> à un moment qui vous convient.
-          Des centaines de clients nous font confiance chaque année — nous avons hâte de vous offrir le même service de qualité.
+          Merci d'avoir choisi <strong>Experts Portes de Garage</strong>. Nous avons bien reçu votre demande :
+          <strong>nous vous contacterons sous peu pour planifier le rendez-vous</strong>.
         </p>
 
         <div style="background: #fef2f2; border: 2px solid #DC2626; border-radius: 10px; padding: 20px 24px; margin: 20px 0;">
@@ -252,7 +251,7 @@ export function buildClientEmailHtml(data: BookingPayload, pdfAttached?: boolean
         ${priceSection}
 
         <p style="font-size: 14px; color: #4b5563; line-height: 1.6;">
-          Des questions? Appelez-nous au <a href="${PHONE_HREF}" style="color: #DC2626; font-weight: 700;">${PHONE_DISPLAY}</a> ou répondez à ce courriel — nous sommes là pour vous.
+          Des questions? Appelez-nous au <a href="${PHONE_HREF}" style="color: #DC2626; font-weight: 700;">${PHONE_DISPLAY}</a> ou répondez à ce courriel.
         </p>
         <hr style="border: none; border-top: 1px solid #f3f4f6; margin: 20px 0;">
         <p style="margin: 0; font-size: 12px; color: #9ca3af; text-align: center;">
@@ -294,7 +293,7 @@ export function buildReviewEmailHtml(nom: string): string {
     </div>`;
 }
 
-// Resend v6 ne lance pas d'erreur en cas d'échec d'envoi — il retourne { data, error }.
+// Resend v6 ne lance pas d'erreur en cas d'échec d'envoi : il retourne { data, error }.
 // Sans cette vérification, un envoi refusé passe silencieusement pour un succès.
 async function sendOrThrow(resend: Resend, payload: Parameters<typeof resend.emails.send>[0]): Promise<void> {
   const { error } = await resend.emails.send(payload);
@@ -322,7 +321,7 @@ export async function sendBookingEmails(data: BookingPayload, pdfBuffer?: Buffer
   const clientEmail: Parameters<typeof resend.emails.send>[0] = {
     from,
     to: [data.courriel],
-    subject: `Bonjour ${data.nom.trim().split(/\s+/)[0]}, nous avons bien reçu votre demande — Experts Portes de Garage`,
+    subject: `Bonjour ${data.nom.trim().split(/\s+/)[0]}, nous avons bien reçu votre demande`,
     html: buildClientEmailHtml(data, !!pdfBuffer),
   };
   if (pdfBuffer) {
@@ -336,7 +335,7 @@ export async function sendBookingEmails(data: BookingPayload, pdfBuffer?: Buffer
     sendOrThrow(resend, {
       from,
       to: [process.env.OWNER_EMAIL!],
-      subject: `Nouvelle demande — ${data.serviceType} — ${data.nom}`,
+      subject: `Nouvelle demande : ${data.serviceType}, ${data.nom}`,
       html: buildOwnerEmailHtml(data),
     }),
     sendOrThrow(resend, clientEmail),

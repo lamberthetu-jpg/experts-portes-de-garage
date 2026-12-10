@@ -174,8 +174,8 @@ function QuoteDocument({ data, quoteNum, today }: { data: WeatherSealBookingPayl
         {hasInconnu && (
           <View style={s.tableRow}>
             <Text style={[s.cellText, s.col1]}>Inspection complète sur place</Text>
-            <Text style={[s.cellText, s.col2]}>—</Text>
-            <Text style={[s.cellText, s.col3]}>—</Text>
+            <Text style={[s.cellText, s.col2]}></Text>
+            <Text style={[s.cellText, s.col3]}></Text>
             <Text style={[s.cellTextBold, s.col4]}>À déterminer</Text>
           </View>
         )}
@@ -204,13 +204,13 @@ function QuoteDocument({ data, quoteNum, today }: { data: WeatherSealBookingPayl
 
         {/* Payment instructions */}
         <View style={s.paymentBox}>
-          <Text style={s.paymentTitle}>💳 Paiement en avance — Instructions</Text>
+          <Text style={s.paymentTitle}>💳 Paiement en avance : instructions</Text>
           <Text style={s.paymentLine}>
             Pour payer en avance par <Text style={s.paymentBold}>virement Interac</Text>, envoyez le montant total à :
           </Text>
           <Text style={[s.paymentLine, { fontFamily: "Helvetica-Bold", fontSize: 10 }]}>{EMAIL}</Text>
           <Text style={[s.paymentLine, { marginTop: 6 }]}>
-            Référence : <Text style={s.paymentBold}>Soumission N° {quoteNum} — {data.nom}</Text>
+            Référence : <Text style={s.paymentBold}>Soumission N° {quoteNum}, {data.nom}</Text>
           </Text>
           <Text style={[s.paymentLine, { marginTop: 6, color: GRAY, fontSize: 8 }]}>
             Le paiement sera confirmé par courriel avant votre rendez-vous. Pour toute question, appelez-nous au {PHONE_DISPLAY}.

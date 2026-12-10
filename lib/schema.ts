@@ -109,7 +109,7 @@ export const businessSchema = {
   name: BUSINESS_NAME,
   legalName: BUSINESS_NAME,
   description:
-    "Réparation de portes de garage résidentielles à Granby et dans un rayon de 45 km. Ressorts, câbles, roulettes, ouvre-portes et coupe-froid. Service le jour même, sept jours sur sept. Un seul homme se déplace, Lambert Hétu, du premier appel jusqu'à la fin des travaux.",
+    "Réparation de portes de garage résidentielles à Granby et dans un rayon de 45 km. Ressorts, câbles, roulettes, ouvre-portes et coupe-froid. Service le jour même, sept jours sur sept. Une petite équipe locale de deux techniciens; Lambert Hétu, le propriétaire, répond au téléphone.",
   url: SITE_URL,
   telephone: PHONE_DISPLAY,
   email: EMAIL,

@@ -51,7 +51,6 @@ const CITY_IMAGES: Record<string, string> = {
   "portes-de-garage-cowansville": "/images/villes/ville-cowansville.webp",
   "portes-de-garage-farnham": "/images/villes/ville-farnham.webp",
   "portes-de-garage-saint-hyacinthe": "/images/villes/ville-saint-hyacinthe.webp",
-  "portes-de-garage-magog": "/images/villes/ville-magog.webp",
   "portes-de-garage-bromont": "/images/villes/ville-bromont.webp",
   "portes-de-garage-waterloo": "/images/villes/ville-waterloo.webp",
 };
@@ -63,7 +62,6 @@ const CITY_LINKS = [
   { label: "Sutton", slug: "portes-de-garage-sutton" },
   { label: "Saint-Césaire", slug: "portes-de-garage-saint-cesaire" },
   { label: "Saint-Hyacinthe", slug: "portes-de-garage-saint-hyacinthe" },
-  { label: "Magog", slug: "portes-de-garage-magog" },
   { label: "Bromont", slug: "portes-de-garage-bromont" },
   { label: "Waterloo", slug: "portes-de-garage-waterloo" },
   { label: "Cowansville", slug: "portes-de-garage-cowansville" },
@@ -386,7 +384,7 @@ export default async function SlugPage(props: PageProps<"/[slug]">) {
                 Prêt à planifier votre service?
               </p>
               <p className="text-gray-500 text-sm">
-                Nos techniciens se déplacent rapidement partout en Estrie et Montérégie.
+                Nos deux techniciens se déplacent à Granby et dans un rayon de 45 km.
               </p>
             </div>
             <div className="flex gap-3 shrink-0">

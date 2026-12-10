@@ -1,22 +1,26 @@
 ---
-title: "Réparation urgente de porte de garage à Rougemont"
+title: "Réparation de porte de garage à Rougemont"
 slug: "portes-de-garage-rougemont"
 date: "2026-11-19"
 status: "publish"
 type: "page"
 link: "https://expertsportesdegarage.ca/portes-de-garage-rougemont/"
-excerpt: "Porte de garage bloquée, ressort ou câble cassé à Rougemont? Je me déplace aujourd'hui, urgence 24/7. Réparation, ouvre-porte et installation. Appelez le 438-808-9604."
+excerpt: "Porte de garage à Rougemont : mise au point, ressorts, câbles, ouvre-portes. À une demi-heure de Granby par la 112, déplacement inclus. Appelez le 438-808-9604."
 ---
 
-## RÉPARATION DE PORTE DE GARAGE À ROUGEMONT
+## Rougemont, à une demi-heure de Granby
 
-Vous habitez **Rougemont**, au pied du mont Rougemont? Je viens de Granby, à une demi-heure. Une porte bloquée, un ressort cassé ou une auto prise dans le garage : je me déplace aujourd'hui.
+Rougemont est à environ 29 km de Granby, tout droit par la route 112, en passant par Saint-Paul-d'Abbotsford et Saint-Césaire. Une demi-heure de route. Une porte bloquée, un ressort cassé ou une auto prise dans le garage : on se déplace aujourd'hui.
 
-Je m'appelle Lambert et je travaille seul, de Granby. Quand vous appelez, c'est moi qui réponds et c'est moi qui viens. Appelez le [438-808-9604](tel:4388089604), 7 jours sur 7.
+Experts Portes de Garage, c'est une petite équipe locale de Granby, avec une licence RBQ. Quand vous appelez le [438-808-9604](tel:4388089604), vous parlez à Lambert, et c'est l'un de nos deux techniciens qui se déplace, 7 jours sur 7.
 
-## Les pannes que je règle à Rougemont
+## Ce qu'on a fait à Rougemont
 
-**Ressort cassé** : un gros « bang » dans le garage et la porte ne lève plus. Je le remplace le jour même dans la plupart des cas. [Ressort cassé : ce qu'il faut savoir](/reparation-ressort-porte-de-garage)
+En novembre, on a fait une mise au point de porte de garage à Rougemont : lubrification, inspection des ressorts et des câbles, réglage de l'ouvre-porte. C'est la visite qui évite de se faire prendre avec une porte bloquée en plein mois de janvier.
+
+## Les pannes qu'on règle à Rougemont
+
+**Ressort cassé** : un gros « bang » dans le garage et la porte ne lève plus. On le remplace le jour même dans la plupart des cas. [Ressort cassé : ce qu'il faut savoir](/reparation-ressort-porte-de-garage)
 
 **Câble sorti ou cassé** : la porte penche d'un côté ou reste coincée à moitié. [Câble cassé](/reparation-cable-porte-de-garage)
 
@@ -24,28 +28,30 @@ Je m'appelle Lambert et je travaille seul, de Granby. Quand vous appelez, c'est 
 
 **Porte sortie du rail** : les roulettes ont débarqué et la porte est de travers. [Porte sortie du rail](/porte-de-garage-sortie-du-rail)
 
-**Ouvre-porte** : moteur qui force, porte qui remonte toute seule, télécommande qui ne répond plus.
+**Ouvre-porte** : moteur qui force, porte qui remonte toute seule, télécommande qui ne répond plus. On installe des ouvre-portes LiftMaster.
 
-**Coupe-froid et ajustement** : le jour passe sous la porte, l'air froid entre.
+**Coupe-froid et ajustement** : le jour passe sous la porte, l'air froid entre. [Coupe-froid](/remplacement-coupe-froid-porte-de-garage)
 
 ## Prix clairs
 
-Le taux horaire est de 170 $/h (minimum 125 $), les pièces en sus, et je vous donne le prix avant de commencer. Pour une urgence qui ne peut pas attendre (auto prise, porte ouverte la nuit), la sortie est à 400 $, première heure sur place comprise. Si votre porte peut attendre à demain, vous payez seulement le taux normal. Si je ne suis pas capable de réparer votre porte, vous ne payez rien.
+Le taux horaire est de 170 $/h (minimum 125 $), les pièces en sus, et on vous donne le prix avant de commencer. Pour une urgence qui ne peut pas attendre (auto prise, porte ouverte la nuit), la sortie est à 400 $, première heure sur place comprise. Si votre porte peut attendre à demain, vous payez seulement le taux normal. Si on n'est pas capables de réparer votre porte, vous ne payez rien.
 
-## Rougemont : vergers, cidreries et maisons de campagne
+## Rougemont : la 112, les vergers et les rangs
 
-Beaucoup de garages servent aussi à ranger l'équipement de la cour. Une porte qui reste ouverte ou qui ne ferme plus étanche, c'est le froid et les petites bêtes qui entrent. Je règle ça, coupe-froid compris.
+Au village comme dans les rangs autour des vergers, les pannes sont les mêmes qu'ailleurs, mais l'attente est plus longue quand on est loin de tout. Un ressort standard fait environ 10 000 cycles. Si le vôtre n'a jamais été changé, une mise au point vaut la peine avant qu'il lâche.
+
+Comme on passe souvent sur la 112 pour aller à Saint-Paul-d'Abbotsford et à Saint-Césaire, on regroupe les visites du secteur pour vous éviter d'attendre.
 
 ## FAQ sur les portes de garage à Rougemont
 
 Vous venez vraiment à Rougemont le jour même?
 
-Oui, pour une urgence (porte bloquée, auto prise, porte qui ne ferme plus), je laisse ma route de la journée pour me rendre chez vous. Pour le reste, je passe quand je suis dans votre secteur, en vous confirmant la veille.
+Oui, pour une urgence (porte bloquée, auto prise, porte qui ne ferme plus), on laisse la route de la journée pour se rendre chez vous. Pour le reste, on passe quand on est dans votre secteur, en vous confirmant la veille.
 
 Y a-t-il des frais de déplacement pour Rougemont?
 
-Rougemont est à environ 29 km de Granby en auto. Les 35 premiers kilomètres sont inclus. Au-delà, c'est 0,75 $ par kilomètre (aller-retour), et rien si ça fait moins de 15 $. Je vous le dis avant de partir.
+Rougemont est à environ 29 km de Granby par la 112. Les 35 premiers kilomètres sont inclus, donc pas de frais de déplacement. Au-delà de 35 km, c'est 0,75 $ par kilomètre (aller-retour), et rien si ça fait moins de 15 $.
 
 Desservez-vous les environs de Rougemont?
 
-Oui : Saint-Césaire, Ange-Gardien, Marieville, Saint-Jean-Baptiste et Saint-Paul-d'Abbotsford, et toute la région autour de Granby (MRC Rouville et voisines).
+Oui : Saint-Césaire, Saint-Paul-d'Abbotsford, Ange-Gardien, Marieville et Granby. Rougemont fait partie de la MRC de Rouville.

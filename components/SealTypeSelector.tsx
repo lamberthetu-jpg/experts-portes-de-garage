@@ -8,7 +8,7 @@ const sealTypes = [
     label: "Joint de bas de porte",
     desc: "Le caoutchouc fixé au bas du panneau inférieur. Amortit le contact avec le sol et bloque les infiltrations. Le plus sollicité — et le plus souvent à remplacer.",
     detail: "Ce joint absorbe les chocs à chaque ouverture et fermeture. Il est en contact direct avec le sol, la neige et l'eau. Un joint de bas de porte usé laisse passer l'air froid, l'eau et les insectes sous la porte.",
-    image: "/images/coupe-froid/joint_de_bas_de_portes_v2.png",
+    image: "/images/coupe-froid/joint_de_bas_de_portes_v2.webp",
   },
   {
     id: "lateraux",
@@ -22,7 +22,7 @@ const sealTypes = [
     label: "Reteneur du bas",
     desc: "Rail en aluminium ou PVC qui retient le caoutchouc d'étanchéité en forme de U au bas de la porte. Le reteneur du bas guide et maintient le caoutchouc en place pour une étanchéité optimale et durable.",
     detail: "Rail en aluminium ou PVC qui retient le caoutchouc d'étanchéité en forme de U au bas de la porte. Le reteneur du bas guide et maintient le caoutchouc en place pour une étanchéité optimale et durable.",
-    image: "/images/coupe-froid/reteneur_du_bas_v2.png",
+    image: "/images/coupe-froid/reteneur_du_bas_v2.webp",
   },
 ];
 

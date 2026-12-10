@@ -12,7 +12,7 @@ import { WeatherSealBookingProvider } from "@/context/WeatherSealBookingContext"
 import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/config";
 
 const HERO_BG =
-  "/images/coupe-froid/page_coupe_froid_background.jpg";
+  "/images/coupe-froid/page_coupe_froid_background.webp";
 const LOGO_SRC = "/images/logo_experts.png";
 
 export const metadata: Metadata = {
@@ -33,7 +33,7 @@ const faqItems: FaqItem[] = [
   },
   {
     q: "Comment savoir si mon coupe-froid doit être remplacé ou simplement ajusté?",
-    a: "Si le joint est craquelé, durci ou décollé, le remplacement est nécessaire. Si la porte est simplement mal alignée, un ajustement peut suffire. Nos techniciens évaluent la situation sur place et vous recommandent la meilleure solution.",
+    a: "Si le joint est craquelé, durci ou décollé, le remplacement est nécessaire. Si la porte est simplement mal alignée, un ajustement peut suffire. On évalue la situation sur place et vous recommandent la meilleure solution.",
   },
   {
     q: "Est-ce que vous intervenez en urgence pour un coupe-froid?",
@@ -45,7 +45,7 @@ const faqItems: FaqItem[] = [
   },
   {
     q: "Desservez-vous toute la région de Granby et l'Estrie?",
-    a: "Oui, nous intervenons dans toute la région de Granby, Bromont, Waterloo, Cowansville, Magog, Saint-Hyacinthe et les environs, dans un rayon de 45 km.",
+    a: "Oui, nous intervenons dans toute la région de Granby, Bromont, Waterloo, Cowansville, Saint-Hyacinthe et les environs, dans un rayon de 45 km.",
   },
 ];
 
@@ -244,7 +244,7 @@ export default function RemplacementCoupeFroidPage() {
                 <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
               </svg>
               <p className="font-heading text-white uppercase text-sm">Zone de service</p>
-              <p className="text-gray-400 text-xs">Granby, Bromont, Waterloo, Cowansville, Magog et environs</p>
+              <p className="text-gray-400 text-xs">Granby, Bromont, Waterloo, Cowansville et environs</p>
             </div>
             <div className="flex flex-col items-center gap-2">
               <svg className="w-8 h-8 text-brand" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>

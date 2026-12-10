@@ -15,7 +15,7 @@ const services = [
 
 const team = [
   {
-    label: "Technicien qualifié et expérimenté",
+    label: "Lambert Hétu, propriétaire et technicien",
     icon: (
       <svg className="w-4 h-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
         <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
@@ -24,7 +24,7 @@ const team = [
     ),
   },
   {
-    label: "Formation continue obligatoire",
+    label: "Un deuxième technicien sur la route depuis octobre 2026",
     icon: (
       <svg className="w-4 h-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
         <path d="M12 20h9" />
@@ -33,7 +33,7 @@ const team = [
     ),
   },
   {
-    label: "Nous apprenons les dernières techniques et technologies",
+    label: "Toutes marques réparées, ouvre-portes LiftMaster installés",
     icon: (
       <svg className="w-4 h-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
         <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
@@ -41,7 +41,7 @@ const team = [
     ),
   },
   {
-    label: "Nous ne nous contentons pas de faire «correct» — nous visons l'excellence",
+    label: "Le prix avant de commencer, pas de surprise sur la facture",
     icon: (
       <svg className="w-4 h-4 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round">
         <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
@@ -52,7 +52,7 @@ const team = [
 
 const distinctions: { text: string; svg: ReactNode }[] = [
   {
-    text: "Équipe moderne avec mentalité de croissance",
+    text: "Petite équipe locale, basée à Granby",
     svg: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" className="w-6 h-6"><path d="M12 2L8 8H4l4 4-1.5 5.5L12 14l5.5 3.5L16 12l4-4h-4L12 2z"/><circle cx="12" cy="14" r="1" fill="currentColor"/></svg>,
   },
   {
@@ -83,8 +83,8 @@ const values = [
 
 const reasons = [
   "Formation continue et outils à jour",
-  "Un technicien qui prend son travail au sérieux",
-  "Pas de vieilles méthodes dépassées — on utilise ce qu'il y a de mieux",
+  "Une petite équipe locale qui prend son travail au sérieux",
+  "Seulement du résidentiel, dans un rayon de 45 km autour de Granby",
   "Service 24/7 pour les urgences",
   "Garantie sur nos travaux",
   "Tarifs justes sans frais cachés",
@@ -123,7 +123,7 @@ export default function AProposPageContent() {
           <h1 className="reveal d1 font-heading text-4xl md:text-5xl text-white uppercase leading-tight mb-4">
             À Propos de <span className="text-brand">Nous</span>
           </h1>
-          <p className="reveal d2 text-white/70 text-lg">Vos experts en portes de garage depuis 2010</p>
+          <p className="reveal d2 text-white/70 text-lg">Une petite équipe locale de Granby</p>
         </div>
       </section>
 
@@ -133,16 +133,15 @@ export default function AProposPageContent() {
           <div className="flex flex-col lg:flex-row items-center gap-12">
             {/* Text */}
             <div className="flex-1">
-              <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2">Notre mission</p>
               <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-[#1a1a1a] uppercase mb-8 leading-tight">
-                Une équipe qui évolue
+                Une petite équipe locale
               </h2>
               <div className="space-y-5 text-gray-600 text-base leading-relaxed">
                 <p className="reveal d2">
-                  Nous ne sommes pas une vieille entreprise figée dans ses habitudes. Nous sommes une équipe de <strong className="text-[#1a1a1a]">techniciens qualifiés qui croit en l&apos;innovation et à l&apos;apprentissage constant</strong>. Chaque jour, nous améliorons nos compétences et nos méthodes.
+                  Experts Portes de Garage, c&apos;est une entreprise de Granby fondée par Lambert Hétu. On est maintenant <strong className="text-[#1a1a1a]">deux techniciens sur la route</strong>, et on fait seulement du résidentiel : réparation, ouvre-portes, coupe-froid et portes neuves.
                 </p>
                 <p className="reveal d3">
-                  Notre engagement? Vous offrir un service <strong className="text-[#1a1a1a]">rapide, honnête et moderne</strong>. Pas de vieilles recettes, pas de complacence. On apprend, on s&apos;améliore, et on vous le prouve chaque jour.
+                  Quand vous appelez, vous parlez à Lambert. Vous avez le prix avant qu&apos;on commence, et c&apos;est l&apos;un de nos deux techniciens qui se déplace, <strong className="text-[#1a1a1a]">dans un rayon de 45 km autour de Granby</strong>.
                 </p>
               </div>
             </div>
@@ -164,7 +163,6 @@ export default function AProposPageContent() {
       {/* ── 3. CE QU'ON FAIT ── */}
       <section className="bg-[#f5f5f5] py-14">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">Nos services</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-[#1a1a1a] uppercase text-center mb-10 leading-tight">
             Ce qu&apos;on fait
           </h2>
@@ -188,9 +186,8 @@ export default function AProposPageContent() {
         <div className="absolute inset-0 technicien-bg" />
         <div className="absolute inset-0 bg-[#1a1a1a]/80" />
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">Qui vient chez vous</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-white uppercase text-center mb-10 leading-tight">
-            Moi, Lambert Hétu
+            Qui vient chez vous
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {team.map((t, i) => (
@@ -212,7 +209,6 @@ export default function AProposPageContent() {
       {/* ── 5. CE QUI NOUS DISTINGUE ── */}
       <section className="bg-brand py-14">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-white/70 font-bold text-sm uppercase tracking-widest mb-2 text-center">Notre différence</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-white uppercase text-center mb-10 leading-tight">
             Ce qui nous distingue
           </h2>
@@ -232,7 +228,6 @@ export default function AProposPageContent() {
       {/* ── 6. NOS VALEURS ── */}
       <section className="bg-[#1a1a1a] py-14">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">Ce en quoi on croit</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-white uppercase text-center mb-10 leading-tight">
             Nos valeurs
           </h2>
@@ -250,7 +245,6 @@ export default function AProposPageContent() {
       {/* ── 7. POURQUOI NOUS CHOISIR ── */}
       <section className="bg-white py-14">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">Nos avantages</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-[#1a1a1a] uppercase text-center mb-10 leading-tight">
             Pourquoi nous choisir
           </h2>
@@ -272,7 +266,6 @@ export default function AProposPageContent() {
       {/* ── 8. TÉMOIGNAGES ── */}
       <section className="bg-[#f5f5f5] py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">Ce qu&apos;ils disent</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-[#1a1a1a] uppercase text-center mb-10 leading-tight">
             Témoignages
           </h2>

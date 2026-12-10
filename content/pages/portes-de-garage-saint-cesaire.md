@@ -12,7 +12,7 @@ excerpt: "Porte de garage bloquée, ressort ou câble cassé à Saint-Césaire? 
 
 Vous habitez **Saint-Césaire**, dans la MRC de Rouville? Je viens de Granby. Une porte bloquée, un ressort cassé, un câble sorti ou une auto prise dans le garage : appelez-moi.
 
-Je m'appelle Lambert et je travaille seul, de Granby. Quand vous appelez, c'est moi qui réponds et c'est moi qui viens. Appelez le [438-808-9604](tel:4388089604), 7 jours sur 7.
+Je m'appelle Lambert. On est une petite équipe locale de Granby : quand vous appelez, c'est moi qui réponds, et c'est moi ou mon technicien qui se déplace. Appelez le [438-808-9604](tel:4388089604), 7 jours sur 7.
 
 ## Les pannes que je règle à Saint-Césaire
 

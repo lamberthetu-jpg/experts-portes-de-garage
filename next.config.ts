@@ -15,6 +15,8 @@ const nextConfig: NextConfig = {
       // 10 déc. 2026 : aussi hors des 45 km.
       "saint-jean-sur-richelieu",
       "beloeil",
+      // 10 déc. 2026 (lot 2) : Magog, 55 km par la route, 48 km à vol d'oiseau.
+      "magog",
     ]
       .map((ville) => ({
         source: `/portes-de-garage-${ville}`,

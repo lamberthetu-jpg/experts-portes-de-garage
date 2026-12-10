@@ -1,22 +1,26 @@
 ---
-title: "Réparation urgente de porte de garage à Roxton Falls"
+title: "Réparation de porte de garage à Roxton Falls"
 slug: "portes-de-garage-roxton-falls"
 date: "2026-11-19"
 status: "publish"
 type: "page"
 link: "https://expertsportesdegarage.ca/portes-de-garage-roxton-falls/"
-excerpt: "Porte de garage bloquée, ressort ou câble cassé à Roxton Falls? Je me déplace aujourd'hui, urgence 24/7. Réparation, ouvre-porte et installation. Appelez le 438-808-9604."
+excerpt: "Porte de garage à Roxton Falls : ajustement, ressorts, câbles, coupe-froid. Une demi-heure par la 139, déplacement inclus. On est déjà venus dans le 4e Rang. 438-808-9604."
 ---
 
-## RÉPARATION DE PORTE DE GARAGE À ROXTON FALLS
+## Roxton Falls, à une demi-heure de Granby
 
-Vous habitez **Roxton Falls**? Je viens de Granby, à une demi-heure. Une porte bloquée, un ressort cassé ou une auto prise dans le garage : je me déplace aujourd'hui.
+Roxton Falls est à environ 30 km de Granby, tout droit par la route 139 en passant par Roxton Pond. Une demi-heure de route. Une porte bloquée, un ressort cassé ou une auto prise dans le garage : on se déplace aujourd'hui.
 
-Je m'appelle Lambert et je travaille seul, de Granby. Quand vous appelez, c'est moi qui réponds et c'est moi qui viens. Appelez le [438-808-9604](tel:4388089604), 7 jours sur 7.
+Experts Portes de Garage, c'est une petite équipe locale de Granby, avec une licence RBQ. Quand vous appelez le [438-808-9604](tel:4388089604), vous parlez à Lambert, et c'est l'un de nos deux techniciens qui se déplace, 7 jours sur 7.
 
-## Les pannes que je règle à Roxton Falls
+## Ce qu'on a fait à Roxton Falls
 
-**Ressort cassé** : un gros « bang » dans le garage et la porte ne lève plus. Je le remplace le jour même dans la plupart des cas. [Ressort cassé : ce qu'il faut savoir](/reparation-ressort-porte-de-garage)
+En octobre, on est allés dans le 4e Rang pour une porte de garage qui ne fonctionnait plus comme du monde. Une heure et demie sur place : ajustement complet de la porte et lubrification de toutes les pièces qui bougent. À la fin, la porte ouvrait et fermait normalement.
+
+## Les pannes qu'on règle à Roxton Falls
+
+**Ressort cassé** : un gros « bang » dans le garage et la porte ne lève plus. On le remplace le jour même dans la plupart des cas. [Ressort cassé : ce qu'il faut savoir](/reparation-ressort-porte-de-garage)
 
 **Câble sorti ou cassé** : la porte penche d'un côté ou reste coincée à moitié. [Câble cassé](/reparation-cable-porte-de-garage)
 
@@ -24,28 +28,28 @@ Je m'appelle Lambert et je travaille seul, de Granby. Quand vous appelez, c'est 
 
 **Porte sortie du rail** : les roulettes ont débarqué et la porte est de travers. [Porte sortie du rail](/porte-de-garage-sortie-du-rail)
 
-**Ouvre-porte** : moteur qui force, porte qui remonte toute seule, télécommande qui ne répond plus.
+**Ouvre-porte** : moteur qui force, porte qui remonte toute seule, télécommande qui ne répond plus. On installe des ouvre-portes LiftMaster.
 
-**Coupe-froid et ajustement** : le jour passe sous la porte, l'air froid entre.
+**Coupe-froid et ajustement** : le jour passe sous la porte, l'air froid entre. [Coupe-froid](/remplacement-coupe-froid-porte-de-garage)
 
 ## Prix clairs
 
-Le taux horaire est de 170 $/h (minimum 125 $), les pièces en sus, et je vous donne le prix avant de commencer. Pour une urgence qui ne peut pas attendre (auto prise, porte ouverte la nuit), la sortie est à 400 $, première heure sur place comprise. Si votre porte peut attendre à demain, vous payez seulement le taux normal. Si je ne suis pas capable de réparer votre porte, vous ne payez rien.
+Le taux horaire est de 170 $/h (minimum 125 $), les pièces en sus, et on vous donne le prix avant de commencer. Pour une urgence qui ne peut pas attendre (auto prise, porte ouverte la nuit), la sortie est à 400 $, première heure sur place comprise. Si votre porte peut attendre à demain, vous payez seulement le taux normal. Si on n'est pas capables de réparer votre porte, vous ne payez rien.
 
-## Roxton Falls : un village, ses vieilles maisons et ses garages
+## Roxton Falls : le village et les rangs
 
-Beaucoup de portes ici ont fait leur temps sans jamais avoir été entretenues. Souvent, ce n'est pas la porte qu'il faut changer, juste un ressort, des roulettes ou un câble. Je vous le dis franchement.
+Une porte qui n'a jamais été réajustée finit par forcer : l'ouvre-porte travaille trop fort et les pièces s'usent plus vite. Un bon ajustement règle souvent le problème sans changer de pièces.
 
 ## FAQ sur les portes de garage à Roxton Falls
 
 Vous venez vraiment à Roxton Falls le jour même?
 
-Oui, pour une urgence (porte bloquée, auto prise, porte qui ne ferme plus), je laisse ma route de la journée pour me rendre chez vous. Pour le reste, je passe quand je suis dans votre secteur, en vous confirmant la veille.
+Oui, pour une urgence (porte bloquée, auto prise, porte qui ne ferme plus), on laisse la route de la journée pour se rendre chez vous. Pour le reste, on passe quand on est dans votre secteur, en vous confirmant la veille.
 
 Y a-t-il des frais de déplacement pour Roxton Falls?
 
-Roxton Falls est à environ 31 km de Granby en auto. Les 35 premiers kilomètres sont inclus. Au-delà, c'est 0,75 $ par kilomètre (aller-retour), et rien si ça fait moins de 15 $. Je vous le dis avant de partir.
+Roxton Falls est à environ 30 km de Granby par la 139. Les 35 premiers kilomètres sont inclus, donc pas de frais de déplacement. Au-delà de 35 km, c'est 0,75 $ par kilomètre (aller-retour), et rien si ça fait moins de 15 $.
 
 Desservez-vous les environs de Roxton Falls?
 
-Oui : Béthanie, Upton, Acton Vale, Saint-Joachim-de-Shefford et Roxton Pond, et toute la région autour de Granby (MRC Acton et voisines).
+Oui : Roxton Pond, Béthanie, Sainte-Cécile-de-Milton, Saint-Valérien-de-Milton et Acton Vale. Roxton Falls fait partie de la MRC d'Acton.

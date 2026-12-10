@@ -27,7 +27,6 @@ const CITY_SLUGS = [
   "portes-de-garage-upton",
   "portes-de-garage-lawrenceville",
   "portes-de-garage-saint-hyacinthe",
-  "portes-de-garage-magog",
   "portes-de-garage-bromont",
   "portes-de-garage-waterloo",
   "portes-de-garage-cowansville",

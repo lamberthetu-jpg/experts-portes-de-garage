@@ -41,15 +41,10 @@ export default function HeroSection() {
           <div
             className="flex-1 text-center lg:text-left pb-16 hero-fade-in"
           >
-            {/* Zone label */}
-            <div className="inline-flex items-center gap-2 bg-brand/8 border border-brand/20 text-brand rounded-full px-4 py-1.5 text-xs font-bold uppercase tracking-widest mb-6">
-              Estrie &amp; Montérégie
-            </div>
-
             {/* Headline */}
             <h1 className="font-heading text-4xl md:text-5xl lg:text-[3.5rem] text-[#1a1a1a] uppercase leading-tight mb-5">
-              Bienvenue chez{" "}
-              <span className="text-brand">Experts Portes de Garage</span>
+              Réparation de portes de garage{" "}
+              <span className="text-brand">à Granby et environs</span>
             </h1>
 
             <p className="text-gray-500 text-lg leading-relaxed mb-8 max-w-lg mx-auto lg:mx-0">

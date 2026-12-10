@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { getAllPageSlugs, getAllBlogSlugs } from "@/lib/content";
+import { getAllPageSlugs, getAllBlogSlugs, getPageBySlug } from "@/lib/content";
 
 const BASE_URL = "https://www.expertsportesdegarage.ca";
 
@@ -28,12 +28,10 @@ const CITY_SLUGS = [
   "portes-de-garage-lawrenceville",
   "portes-de-garage-saint-hyacinthe",
   "portes-de-garage-magog",
-  "portes-de-garage-saint-jean-sur-richelieu",
   "portes-de-garage-bromont",
   "portes-de-garage-waterloo",
   "portes-de-garage-cowansville",
   "portes-de-garage-farnham",
-  "portes-de-garage-beloeil",
 ];
 
 const SERVICE_SLUGS = [
@@ -50,57 +48,57 @@ const SERVICE_SLUGS = [
   "reparation-cable-porte-de-garage",
   "porte-de-garage-bloquee-auto-prise",
   "porte-de-garage-sortie-du-rail",
+  "mise-au-point",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const allSlugs = getAllPageSlugs();
   const blogSlugs = getAllBlogSlugs();
 
+  // Hors du plan : les brouillons (noindex) et la page Granby redirigée.
   const otherSlugs = allSlugs.filter(
-    (slug) => !CITY_SLUGS.includes(slug) && !SERVICE_SLUGS.includes(slug)
-  );
+    (slug) =>
+      !CITY_SLUGS.includes(slug) &&
+      !SERVICE_SLUGS.includes(slug) &&
+      slug !== "portes-de-garage-granby" &&
+      getPageBySlug(slug)?.status !== "draft"
+  ).concat(["politique-de-confidentialite"]);
 
   return [
     {
       url: BASE_URL,
       changeFrequency: "weekly",
       priority: 1,
-      lastModified: new Date(),
     },
     // Blogue index
     {
       url: `${BASE_URL}/blog`,
       changeFrequency: "weekly",
       priority: 0.8,
-      lastModified: new Date(),
     },
     // Articles de blogue
     ...blogSlugs.map((slug) => ({
       url: `${BASE_URL}/blog/${slug}`,
       changeFrequency: "monthly" as const,
       priority: 0.75,
-      lastModified: new Date(),
     })),
     // Pages services — haute priorité
     ...SERVICE_SLUGS.map((slug) => ({
       url: `${BASE_URL}/${slug}`,
       changeFrequency: "monthly" as const,
       priority: 0.9,
-      lastModified: new Date(),
     })),
     // Pages villes — haute priorité SEO local
     ...CITY_SLUGS.map((slug) => ({
       url: `${BASE_URL}/${slug}`,
       changeFrequency: "monthly" as const,
       priority: 0.85,
-      lastModified: new Date(),
     })),
     // Autres pages
     ...otherSlugs.map((slug) => ({
       url: `${BASE_URL}/${slug}`,
       changeFrequency: "monthly" as const,
       priority: 0.6,
-      lastModified: new Date(),
     })),
   ];
 }

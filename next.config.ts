@@ -12,6 +12,9 @@ const nextConfig: NextConfig = {
       "sainte-julie",
       "chateauguay",
       "sorel-tracy",
+      // 10 déc. 2026 : aussi hors des 45 km.
+      "saint-jean-sur-richelieu",
+      "beloeil",
     ]
       .map((ville) => ({
         source: `/portes-de-garage-${ville}`,

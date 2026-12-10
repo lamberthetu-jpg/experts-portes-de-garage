@@ -14,7 +14,7 @@ import { pageSchema, jsonLdString } from "@/lib/schema";
 import BarreAppelMobile from "@/components/BarreAppelMobile";
 
 const BASE_URL = "https://www.expertsportesdegarage.ca";
-const HERO_BG = "/images/maison_garage_v1.png";
+const HERO_BG = "/images/maison_garage_v1.webp";
 const LOGO_SRC = "/images/logo_experts.png";
 
 const PAGE_IMAGES: Record<string, string> = {
@@ -52,10 +52,8 @@ const CITY_IMAGES: Record<string, string> = {
   "portes-de-garage-farnham": "/images/villes/ville-farnham.webp",
   "portes-de-garage-saint-hyacinthe": "/images/villes/ville-saint-hyacinthe.webp",
   "portes-de-garage-magog": "/images/villes/ville-magog.webp",
-  "portes-de-garage-saint-jean-sur-richelieu": "/images/villes/ville-saint-jean-sur-richelieu.webp",
   "portes-de-garage-bromont": "/images/villes/ville-bromont.webp",
   "portes-de-garage-waterloo": "/images/villes/ville-waterloo.webp",
-  "portes-de-garage-beloeil": "/images/villes/ville-beloeil.webp",
 };
 
 const CITY_LINKS = [
@@ -66,10 +64,8 @@ const CITY_LINKS = [
   { label: "Saint-Césaire", slug: "portes-de-garage-saint-cesaire" },
   { label: "Saint-Hyacinthe", slug: "portes-de-garage-saint-hyacinthe" },
   { label: "Magog", slug: "portes-de-garage-magog" },
-  { label: "Saint-Jean-sur-Richelieu", slug: "portes-de-garage-saint-jean-sur-richelieu" },
   { label: "Bromont", slug: "portes-de-garage-bromont" },
   { label: "Waterloo", slug: "portes-de-garage-waterloo" },
-  { label: "Beloeil", slug: "portes-de-garage-beloeil" },
   { label: "Cowansville", slug: "portes-de-garage-cowansville" },
   { label: "Farnham", slug: "portes-de-garage-farnham" },
   { label: "Saint-Alphonse-de-Granby", slug: "portes-de-garage-saint-alphonse-de-granby" },
@@ -114,6 +110,8 @@ export async function generateMetadata(
   return {
     title: `${page.title} | Experts Portes de Garage`,
     description: page.excerpt,
+    // Brouillons (planifier-une-visite, reservation) : pages vides, hors de Google.
+    ...(page.status === "draft" ? { robots: { index: false, follow: true } } : {}),
     alternates: {
       canonical: `${BASE_URL}/${slug}`,
     },

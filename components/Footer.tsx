@@ -21,6 +21,23 @@ const companyLinks = [
   { href: "/politique-de-confidentialite", label: "Confidentialité" },
 ];
 
+// Pages de villes liées depuis toutes les pages (10 déc. 2026) : sans ces liens,
+// Google ne trouvait les pages de villes que par le plan du site.
+const villeLinks = [
+  { href: "/reparation-porte-garage-granby", label: "Granby" },
+  { href: "/portes-de-garage-bromont", label: "Bromont" },
+  { href: "/portes-de-garage-cowansville", label: "Cowansville" },
+  { href: "/portes-de-garage-farnham", label: "Farnham" },
+  { href: "/portes-de-garage-waterloo", label: "Waterloo" },
+  { href: "/portes-de-garage-shefford", label: "Shefford" },
+  { href: "/portes-de-garage-roxton-pond", label: "Roxton Pond" },
+  { href: "/portes-de-garage-sutton", label: "Sutton" },
+  { href: "/portes-de-garage-saint-cesaire", label: "Saint-Césaire" },
+  { href: "/portes-de-garage-saint-hyacinthe", label: "Saint-Hyacinthe" },
+  { href: "/portes-de-garage-saint-alphonse-de-granby", label: "Saint-Alphonse-de-Granby" },
+  { href: "/portes-de-garage-ange-gardien", label: "Ange-Gardien" },
+];
+
 const blogLinks = [
   { href: "/blog/ressort-porte-de-garage-brise", label: "Ressort brisé : quoi faire?" },
   { href: "/blog/cout-reparation-porte-garage-quebec", label: "Prix des réparations 2026" },
@@ -159,6 +176,18 @@ export default function Footer() {
           </ul>
         </div>
       </div>
+
+      <nav aria-label="Villes desservies" className="max-w-7xl mx-auto px-4 sm:px-6 pb-8 text-sm">
+        <span className="text-white font-semibold mr-2">Réparation de portes de garage à :</span>
+        {villeLinks.map(({ href, label }, i) => (
+          <span key={href}>
+            <Link href={href} className="text-gray-400 hover:text-white transition-colors">
+              {label}
+            </Link>
+            {i < villeLinks.length - 1 && <span className="text-gray-600"> · </span>}
+          </span>
+        ))}
+      </nav>
 
       <div className="border-t border-white/10 py-5 text-center text-xs text-gray-400">
         <p>

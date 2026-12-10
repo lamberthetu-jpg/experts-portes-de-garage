@@ -28,9 +28,9 @@ const anton = Anton({
 const BASE_URL = "https://www.expertsportesdegarage.ca";
 
 export const metadata: Metadata = {
-  title: "Experts Portes de Garage — Réparation rapide, service local",
+  title: "Réparation de porte de garage à Granby | Experts Portes de Garage",
   description:
-    "Service local de réparation de portes de garage — Granby & régions. Urgences 24/7, installation, entretien. Appelez le 438-808-9604.",
+    "Ressort cassé, porte bloquée, ouvre-porte en panne : réparation de portes de garage à Granby, Bromont, Cowansville et environs. Urgences 24/7. 438-808-9604.",
   metadataBase: new URL(BASE_URL),
   openGraph: {
     siteName: "Experts Portes de Garage",

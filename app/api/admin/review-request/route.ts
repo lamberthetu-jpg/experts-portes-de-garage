@@ -37,7 +37,7 @@ export async function POST(req: Request) {
           </a>
         </div>
         <p style="font-size: 13px; color: #999; text-align: center;">
-          Merci beaucoup! — L'équipe Experts Portes de Garage
+          Merci beaucoup! L'équipe Experts Portes de Garage
         </p>
       </div>
     </div>
@@ -53,7 +53,7 @@ export async function POST(req: Request) {
       body: JSON.stringify({
         from: `Experts Portes de Garage <${fromEmail}>`,
         to: [courriel],
-        subject: "Votre avis compte — Experts Portes de Garage",
+        subject: "Votre avis compte pour nous",
         html,
       }),
     });

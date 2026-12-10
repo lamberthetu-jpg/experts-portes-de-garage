@@ -54,7 +54,7 @@ export async function POST(req: Request) {
       from: `Experts Portes de Garage <${process.env.RESEND_FROM_EMAIL!}>`,
       to: [process.env.OWNER_EMAIL!],
       replyTo: process.env.OWNER_EMAIL!,
-      subject: `Demande de rappel${annonce === true ? " (annonce Google)" : ""} — ${propre.nom} — ${propre.telephone}`,
+      subject: `Demande de rappel${annonce === true ? " (annonce Google)" : ""} : ${propre.nom}, ${propre.telephone}`,
       html: `
         <div style="font-family:system-ui,sans-serif;max-width:560px">
           <h2 style="color:#cc0000;margin:0 0 16px">Nouvelle demande de rappel</h2>

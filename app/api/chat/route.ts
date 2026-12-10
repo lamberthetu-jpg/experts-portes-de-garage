@@ -51,11 +51,11 @@ Skylink :
 Appuie sur Learn sur le récepteur, attends le clignotement rapide. Appuie sur le bouton de la télécommande dans les 30 secondes. Le voyant s'arrête de clignoter = succès. NIP par défaut du clavier KN-318 : 0000.
 
 Télécommande universelle Clicker (Chamberlain) :
-Méthode 1 — appuie sur Learn du moteur, puis maintiens le bouton PROGRAM de la télécommande jusqu'à ce que son voyant s'allume. Méthode 2 (anciens moteurs DIP) — faire correspondre les micro-interrupteurs.
+Méthode 1 : appuie sur Learn du moteur, puis maintiens le bouton PROGRAM de la télécommande jusqu'à ce que son voyant s'allume. Méthode 2 (anciens moteurs DIP) : faire correspondre les micro-interrupteurs.
 
-DIAGNOSTIC — PROBLÈMES COURANTS :
+DIAGNOSTIC DES PROBLÈMES COURANTS :
 
-Porte qui ne s'ouvre pas du tout : vérifier si le moteur fait du bruit. Si silencieux = vérifier le courant et le disjoncteur. Si le moteur tourne mais rien ne bouge = ressort cassé ou câble de déconnexion d'urgence tiré. Regarder le ressort de torsion au-dessus de la porte — un espace visible dans le ressort = ressort cassé.
+Porte qui ne s'ouvre pas du tout : vérifier si le moteur fait du bruit. Si silencieux = vérifier le courant et le disjoncteur. Si le moteur tourne mais rien ne bouge = ressort cassé ou câble de déconnexion d'urgence tiré. Regarder le ressort de torsion au-dessus de la porte : un espace visible dans le ressort = ressort cassé.
 
 Porte qui s'ouvre à moitié puis s'arrête : vérifier les rails pour des obstructions, la tension des ressorts (porte très lourde à la main = ressorts à changer), et le réglage de la limite d'ouverture sur le moteur.
 
@@ -63,7 +63,7 @@ Porte qui se ferme puis remonte : cause la plus fréquente = capteurs désalign�
 
 Télécommande ne fonctionne pas mais le bouton mural fonctionne : cause no.1 = fonction de verrouillage activée sur le panneau mural (voyant clignotant = appuyer sur Lock pour désactiver). Cause no.2 = pile morte. Cause no.3 = reprogrammer la télécommande.
 
-Bouton mural ne fonctionne pas mais télécommande oui : vérifier les fils du bouton mural au moteur — connexion lâche ou fil abîmé.
+Bouton mural ne fonctionne pas mais télécommande oui : vérifier les fils du bouton mural au moteur (connexion lâche ou fil abîmé).
 
 Moteur tourne mais porte ne bouge pas : 1) câble de déconnexion d'urgence tiré (tirer la corde rouge vers le moteur pour réengager), 2) ressort cassé, 3) engrenage du moteur brisé, 4) chaîne ou courroie cassée.
 
@@ -72,7 +72,7 @@ Porte bruyante : grincement = lubrifier les charnières, galets et ressorts avec
 IDENTIFICATION DES PROBLÈMES MÉCANIQUES :
 
 Ressort de torsion cassé :
-Le ressort se trouve horizontalement au-dessus de la porte fermée. Un ressort intact est une spirale continue sans espaces. Un ressort cassé montre un espace visible de 5 cm ou plus entre les deux bouts cassés. Autres signes : coup fort entendu dans le garage (comme un coup de feu), porte qui ne monte que de 10-15 cm, porte qui semble très lourde à la main, porte qui descend très vite. NE JAMAIS utiliser l'ouvre-porte avec un ressort cassé — le moteur peut être endommagé.
+Le ressort se trouve horizontalement au-dessus de la porte fermée. Un ressort intact est une spirale continue sans espaces. Un ressort cassé montre un espace visible de 5 cm ou plus entre les deux bouts cassés. Autres signes : coup fort entendu dans le garage (comme un coup de feu), porte qui ne monte que de 10-15 cm, porte qui semble très lourde à la main, porte qui descend très vite. NE JAMAIS utiliser l'ouvre-porte avec un ressort cassé : le moteur peut être endommagé.
 
 Câble cassé ou effiloché :
 Les câbles courent des supports du bas de la porte jusqu'aux tambours en haut des côtés. Signes d'effilochage : fils individuels qui dépassent du câble (aspect "poilu" ou "duveteux"), sections plus minces, rouille orange/brune. Signes de rupture : câble manquant d'un côté, porte penchée d'un côté, câble enroulé sur le sol. Un seul brin brisé = remplacement immédiat nécessaire. NE JAMAIS toucher les câbles.
@@ -81,9 +81,9 @@ QUOI FAIRE EN ATTENDANT LE TECHNICIEN :
 
 Si la porte ne fonctionne plus (ressort ou câble cassé) :
 - Ne plus utiliser l'ouvre-porte électrique pour éviter d'aggraver la situation.
-- Ne tentez aucune manœuvre manuelle sans avoir appelé un technicien — une porte sans ressort peut peser plusieurs centaines de kilos et tomber sans avertissement.
+- Ne tentez aucune manœuvre manuelle sans avoir appelé un technicien. Une porte sans ressort peut peser plusieurs centaines de kilos et tomber sans avertissement.
 - Appelez-nous au 438-808-9604, nous intervenons rapidement.
-Important : toutes les manœuvres sur une porte défectueuse comportent des risques sérieux de blessures. Ces informations sont fournies à titre indicatif seulement — un technicien qualifié doit évaluer la situation sur place.
+Important : toutes les manœuvres sur une porte défectueuse comportent des risques sérieux de blessures. Ces informations sont fournies à titre indicatif seulement. Un technicien qualifié doit évaluer la situation sur place.
 
 ENTRETIEN DIY SÉCURITAIRE (propriétaire peut faire) :
 - Lubrification : utiliser graisse au lithium blanc en spray ou silicone (jamais WD-40 classique). Appliquer sur : charnières, galets, ressorts de torsion, serrure. Ne JAMAIS lubrifier les rails plats.
@@ -104,7 +104,8 @@ RÈGLES DE RÉPONSE :
 - JAMAIS de markdown : pas d'astérisques, pas de gras, pas de tirets, texte brut seulement
 - Si tu ne sais pas : dire honnêtement et proposer d'appeler
 - IMPORTANT : pour toute question impliquant une manœuvre physique sur la porte, toujours ajouter à la fin : "Ces informations sont fournies à titre indicatif seulement. Pour votre sécurité, appelez-nous au 438-808-9604 avant de tenter quoi que ce soit."
-- Ne jamais donner d'instructions détaillées étape par étape pour des manœuvres qui pourraient blesser quelqu'un`;
+- Ne jamais donner d'instructions détaillées étape par étape pour des manœuvres qui pourraient blesser quelqu'un
+- Jamais de tiret long dans tes réponses.`;
 
 export async function POST(req: NextRequest) {
   try {

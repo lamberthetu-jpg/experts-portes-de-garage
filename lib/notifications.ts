@@ -77,7 +77,7 @@ function row(label: string, value: string): string {
 function section(title: string, rows: string): string {
   return `
     <div style="margin-bottom: 24px;">
-      <p style="margin: 0 0 10px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #DC2626;">${title}</p>
+      <p style="margin: 0 0 10px; font-size: 15px; font-weight: 700; color: #DC2626;">${title}</p>
       <table style="border-collapse: collapse; width: 100%;">${rows}</table>
     </div>`;
 }
@@ -146,8 +146,7 @@ export function buildOwnerEmailHtml(data: BookingPayload): string {
   return `
     <div style="${baseStyle} max-width: 600px; margin: 0 auto;">
       <div style="background: #DC2626; padding: 24px 28px; border-radius: 8px 8px 0 0;">
-        <p style="margin: 0; font-size: 12px; color: rgba(255,255,255,0.7); text-transform: uppercase; letter-spacing: 1px;">Experts Portes de Garage</p>
-        <h1 style="margin: 6px 0 0; font-size: 22px; color: #fff;">Nouvelle demande de rendez-vous</h1>
+        <h1 style="margin: 0; font-size: 22px; color: #fff;">Nouvelle demande de rendez-vous</h1>
       </div>
       <div style="background: #fff; padding: 28px; border: 1px solid #e5e7eb; border-top: none; border-radius: 0 0 8px 8px;">
         <div style="background: #fef2f2; border: 2px solid #DC2626; border-radius: 10px; padding: 14px 18px; margin-bottom: 24px;">
@@ -180,7 +179,7 @@ export function buildClientEmailHtml(data: BookingPayload, pdfAttached?: boolean
     if (hasCustomColor) {
       priceSection = `
         <div style="margin: 24px 0; background: #f9fafb; border-radius: 8px; padding: 16px 20px;">
-          <p style="margin: 0 0 6px; font-size: 13px; font-weight: 700; color: #DC2626; text-transform: uppercase; letter-spacing: 0.5px;">💰 Estimation</p>
+          <p style="margin: 0 0 6px; font-size: 16px; font-weight: 700; color: #DC2626;">💰 Estimation</p>
           <p style="margin: 0; font-size: 14px; color: #6b7280;">Le prix des joints latéraux dépend de la couleur choisie. Notre technicien vous confirmera le montant exact lors du rendez-vous.</p>
         </div>`;
     } else if (subtotal > 0) {
@@ -195,13 +194,13 @@ export function buildClientEmailHtml(data: BookingPayload, pdfAttached?: boolean
       }).join("");
       priceSection = `
         <div style="margin: 24px 0;">
-          <p style="margin: 0 0 12px; font-size: 13px; font-weight: 700; color: #DC2626; text-transform: uppercase; letter-spacing: 0.5px;">💰 Votre estimation</p>
+          <p style="margin: 0 0 12px; font-size: 16px; font-weight: 700; color: #DC2626;">💰 Votre estimation</p>
           <table style="width: 100%; border-collapse: collapse;">
             <thead>
               <tr style="background: #f9fafb;">
-                <th style="padding: 8px 0; font-size: 11px; color: #6b7280; text-align: left; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">Description</th>
-                <th style="padding: 8px 0; font-size: 11px; color: #6b7280; text-align: center; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">Mesure</th>
-                <th style="padding: 8px 0; font-size: 11px; color: #6b7280; text-align: right; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">Montant</th>
+                <th style="padding: 8px 0; font-size: 12px; color: #6b7280; text-align: left; font-weight: 600;">Description</th>
+                <th style="padding: 8px 0; font-size: 12px; color: #6b7280; text-align: center; font-weight: 600;">Mesure</th>
+                <th style="padding: 8px 0; font-size: 12px; color: #6b7280; text-align: right; font-weight: 600;">Montant</th>
               </tr>
             </thead>
             <tbody>${rows}</tbody>
@@ -232,8 +231,7 @@ export function buildClientEmailHtml(data: BookingPayload, pdfAttached?: boolean
   return `
     <div style="${baseStyle} max-width: 600px; margin: 0 auto;">
       <div style="background: #DC2626; padding: 24px 28px; border-radius: 8px 8px 0 0;">
-        <p style="margin: 0; font-size: 12px; color: rgba(255,255,255,0.7); text-transform: uppercase; letter-spacing: 1px;">Experts Portes de Garage</p>
-        <h1 style="margin: 6px 0 0; font-size: 22px; color: #fff;">Bonjour ${prenom}, votre demande est reçue!</h1>
+        <h1 style="margin: 0; font-size: 22px; color: #fff;">Bonjour ${prenom}, votre demande est reçue!</h1>
       </div>
       <div style="background: #fff; padding: 28px; border: 1px solid #e5e7eb; border-top: none; border-radius: 0 0 8px 8px;">
         <p style="font-size: 15px; line-height: 1.7; color: #1a1a1a;">
@@ -242,7 +240,7 @@ export function buildClientEmailHtml(data: BookingPayload, pdfAttached?: boolean
         </p>
 
         <div style="background: #fef2f2; border: 2px solid #DC2626; border-radius: 10px; padding: 20px 24px; margin: 20px 0;">
-          <p style="margin: 0 0 12px; font-size: 13px; font-weight: 700; color: #DC2626; text-transform: uppercase; letter-spacing: 0.5px;">📋 Votre demande</p>
+          <p style="margin: 0 0 12px; font-size: 16px; font-weight: 700; color: #DC2626;">📋 Votre demande</p>
           <p style="margin: 6px 0; font-size: 15px;"><strong>Service :</strong> ${data.serviceType}</p>
           <p style="margin: 6px 0; font-size: 15px;"><strong>Adresse :</strong> ${data.adresse}, ${data.ville}</p>
           <p style="margin: 12px 0 0; font-size: 14px; color: #4b5563;">📞 <strong>Prochaine étape :</strong> nous vous appellerons pour fixer la date et l'heure de la visite.</p>
@@ -266,8 +264,7 @@ export function buildReviewEmailHtml(nom: string): string {
   return `
     <div style="${baseStyle} max-width: 600px; margin: 0 auto;">
       <div style="background: #DC2626; padding: 24px 28px; border-radius: 8px 8px 0 0;">
-        <p style="margin: 0; font-size: 12px; color: rgba(255,255,255,0.7); text-transform: uppercase; letter-spacing: 1px;">Experts Portes de Garage</p>
-        <h1 style="margin: 6px 0 0; font-size: 22px; color: #fff;">Merci ${prenom}! 🙏</h1>
+        <h1 style="margin: 0; font-size: 22px; color: #fff;">Merci ${prenom}! 🙏</h1>
       </div>
       <div style="background: #fff; padding: 28px; border: 1px solid #e5e7eb; border-top: none; border-radius: 0 0 8px 8px;">
         <p style="font-size: 15px; line-height: 1.7; color: #1a1a1a;">

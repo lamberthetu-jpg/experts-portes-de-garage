@@ -2,12 +2,12 @@
 title: "Combien coûte la réparation d'une porte de garage au Québec en 2026?"
 slug: "cout-reparation-porte-garage-quebec"
 date: "2026-04-05"
-excerpt: "Ressort, câble, ouvre-porte, panneau — combien devriez-vous payer pour réparer votre porte de garage au Québec? Guide complet des prix avec ce qui influence le coût."
+excerpt: "Ressort, câble, ouvre-porte, panneau, combien devriez-vous payer pour réparer votre porte de garage au Québec? Guide complet des prix avec ce qui influence le coût."
 category: "Budget"
 readTime: "7 min"
 ---
 
-Quand votre porte de garage tombe en panne, la première question est souvent : **combien ça va coûter?** La réponse dépend du type de problème, des pièces nécessaires, et de la région où vous habitez. Dans ce guide, on vous donne les vrais prix du marché québécois en 2026 pour chaque type de réparation — sans cachette.
+Quand votre porte de garage tombe en panne, la première question est souvent : **combien ça va coûter?** La réponse dépend du type de problème, des pièces nécessaires, et de la région où vous habitez. Dans ce guide, on vous donne les vrais prix du marché québécois en 2026 pour chaque type de réparation, sans cachette.
 
 ## Ce qui influence le prix d'une réparation
 
@@ -15,7 +15,7 @@ Avant de donner des chiffres, voici les facteurs qui font varier le coût :
 
 **Le type de réparation.** Un remplacement de ressort n'a pas le même prix qu'une installation complète d'ouvre-porte. Les prix varient énormément selon la complexité.
 
-**La qualité des pièces.** Une roulette bas de gamme coûte 3 $, une roulette haute durabilité en acier coûte 12 $. Même chose pour les ressorts — un ressort standard de 10 000 cycles vs un ressort de 25 000 cycles. La pièce de qualité coûte plus cher à l'achat, mais dure 2 à 3 fois plus longtemps.
+**La qualité des pièces.** Une roulette bas de gamme coûte 3 $, une roulette haute durabilité en acier coûte 12 $. Même chose pour les ressorts, un ressort standard de 10 000 cycles vs un ressort de 25 000 cycles. La pièce de qualité coûte plus cher à l'achat, mais dure 2 à 3 fois plus longtemps.
 
 **L'accessibilité.** Un garage difficile d'accès, un plafond très bas, ou une configuration atypique peut augmenter le temps de travail.
 
@@ -87,7 +87,7 @@ Le bas de porte et les joints latéraux s'usent avec le temps, surtout avec les 
 ### Entretien annuel complet
 **Prix moyen : 80 $ à 150 $**
 
-Comprend l'inspection de toutes les pièces, le graissage des points de friction, le réajustement des ressorts et des câbles, et le test de tous les dispositifs de sécurité. C'est la meilleure façon d'éviter une panne coûteuse — surtout avant l'hiver.
+Comprend l'inspection de toutes les pièces, le graissage des points de friction, le réajustement des ressorts et des câbles, et le test de tous les dispositifs de sécurité. C'est la meilleure façon d'éviter une panne coûteuse, surtout avant l'hiver.
 
 ---
 
@@ -106,7 +106,7 @@ Comprend l'inspection de toutes les pièces, le graissage des points de friction
 
 ---
 
-## Réparer ou remplacer — comment décider?
+## Réparer ou remplacer, comment décider?
 
 Cette question revient souvent, surtout pour les portes de plus de 15 ans. Voici une règle simple :
 
@@ -122,7 +122,7 @@ De plus, une porte neuve offre une meilleure isolation thermique, un meilleur as
 
 **Demandez un devis par téléphone.** Un bon technicien peut vous donner une estimation raisonnable avant même de se déplacer, selon la description du problème.
 
-**Méfiez-vous des prix anormalement bas.** Une réparation de ressort à 99 $ est un signal d'alarme — soit les pièces sont de mauvaise qualité, soit des frais cachés vont s'ajouter.
+**Méfiez-vous des prix anormalement bas.** Une réparation de ressort à 99 $ est un signal d'alarme, soit les pièces sont de mauvaise qualité, soit des frais cachés vont s'ajouter.
 
 **Faites confiance à votre instinct.** Si le technicien vous pousse à remplacer des pièces qui n'ont pas besoin de l'être, c'est un mauvais signe. Un bon professionnel vous dit exactement ce qui est nécessaire et pourquoi.
 

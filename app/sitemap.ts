@@ -71,13 +71,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.75,
     })),
-    // Pages services — haute priorité
+    // Pages services, haute priorité
     ...SERVICE_SLUGS.map((slug) => ({
       url: `${BASE_URL}/${slug}`,
       changeFrequency: "monthly" as const,
       priority: 0.9,
     })),
-    // Pages villes — haute priorité SEO local
+    // Pages villes, haute priorité SEO local
     ...CITY_SLUGS.map((slug) => ({
       url: `${BASE_URL}/${slug}`,
       changeFrequency: "monthly" as const,

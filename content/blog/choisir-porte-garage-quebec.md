@@ -1,33 +1,33 @@
 ---
-title: "Comment choisir sa porte de garage au Québec — Guide complet 2026"
+title: "Comment choisir sa porte de garage au Québec : guide complet 2026"
 slug: "choisir-porte-garage-quebec"
 date: "2026-04-05"
-excerpt: "Style, isolation, matériau, budget — choisir une porte de garage au Québec demande de considérer notre climat particulier. Ce guide vous aide à faire le meilleur choix pour votre maison."
+excerpt: "Style, isolation, matériau, budget, choisir une porte de garage au Québec demande de considérer notre climat particulier. Ce guide vous aide à faire le meilleur choix pour votre maison."
 category: "Installation"
 readTime: "10 min"
 ---
 
 Choisir une porte de garage, ce n'est pas uniquement une décision esthétique. Au Québec, avec des hivers qui oscillent entre -30 °C et des étés humides à +35 °C, la porte doit résister à des conditions climatiques extrêmes tout en étant belle, sécuritaire, et économe en énergie.
 
-Ce guide vous aide à naviguer les choix : matériaux, styles, isolation, marques, et budget — pour que votre nouvelle porte dure 20 à 30 ans sans problème.
+Ce guide vous aide à naviguer les choix : matériaux, styles, isolation, marques, et budget, pour que votre nouvelle porte dure 20 à 30 ans sans problème.
 
 ## Les critères importants au Québec
 
 Avant de regarder les styles et les prix, voici ce qui compte vraiment dans notre contexte climatique :
 
-**L'isolation thermique (valeur R)** — C'est le facteur le plus important si votre garage est attenant à la maison. Plus la valeur R est élevée, meilleure est l'isolation. Au Québec, on recommande un minimum de **R-12 à R-16** pour un garage chauffé ou semi-chauffé.
+**L'isolation thermique (valeur R)** : c'est le facteur le plus important si votre garage est attenant à la maison. Plus la valeur R est élevée, meilleure est l'isolation. Au Québec, on recommande un minimum de **R-12 à R-16** pour un garage chauffé ou semi-chauffé.
 
-**La résistance à l'humidité et à la rouille** — Les cycles de gel-dégel, le sel de déglaçage projeté par les voitures, et l'humidité générale accélèrent la corrosion. Choisissez des matériaux traités et des finitions galvanisées.
+**La résistance à l'humidité et à la rouille** : les cycles de gel-dégel, le sel de déglaçage projeté par les voitures, et l'humidité générale accélèrent la corrosion. Choisissez des matériaux traités et des finitions galvanisées.
 
-**La solidité structurale** — Une porte doit résister aux tempêtes et aux vents violents qui accompagnent les orages québécois. Les portes à sections renforcées tiennent mieux à ces conditions.
+**La solidité structurale** : une porte doit résister aux tempêtes et aux vents violents qui accompagnent les orages québécois. Les portes à sections renforcées tiennent mieux à ces conditions.
 
-**La facilité d'entretien** — Une porte en acier peint nécessite peu d'entretien. Une porte en bois vrai demande une retouche de peinture ou de teinture tous les 2-3 ans.
+**La facilité d'entretien** : une porte en acier peint nécessite peu d'entretien. Une porte en bois vrai demande une retouche de peinture ou de teinture tous les 2-3 ans.
 
 ---
 
 ## Les matériaux disponibles
 
-### Acier — Le choix le plus populaire
+### Acier : le choix le plus populaire
 
 L'acier est le matériau de loin le plus utilisé au Québec pour les portes de garage résidentielles. Voici pourquoi :
 
@@ -46,7 +46,7 @@ L'acier est le matériau de loin le plus utilisé au Québec pour les portes de 
 
 ---
 
-### Aluminium — Pour les designs contemporains
+### Aluminium : pour les designs contemporains
 
 L'aluminium gagne en popularité pour les maisons modernes. Il est souvent utilisé pour les portes avec des insertions de verre.
 
@@ -63,7 +63,7 @@ L'aluminium gagne en popularité pour les maisons modernes. Il est souvent utili
 
 ---
 
-### Fibre de verre — Pour les maisons côtières ou humides
+### Fibre de verre : pour les maisons côtières ou humides
 
 Moins commun au Québec, mais excellent dans les environnements très humides.
 
@@ -79,7 +79,7 @@ Moins commun au Québec, mais excellent dans les environnements très humides.
 
 ---
 
-### Bois — Le charme naturel, mais l'entretien aussi
+### Bois : le charme naturel, mais l'entretien aussi
 
 Les portes en bois massif ou en bois composite ont un charme indéniable, surtout pour les maisons de style traditionnel, chalet, ou Carriage House.
 
@@ -142,7 +142,7 @@ Panneaux entiers en aluminium avec vitrage, laissant entrer un maximum de lumiè
 
 ## Les options d'isolation
 
-L'isolation est déterminée par la **valeur R** — plus elle est élevée, meilleure est l'isolation thermique.
+L'isolation est déterminée par la **valeur R**, plus elle est élevée, meilleure est l'isolation thermique.
 
 | Valeur R | Description | Usage recommandé |
 |----------|-------------|-----------------|
@@ -151,13 +151,13 @@ L'isolation est déterminée par la **valeur R** — plus elle est élevée, mei
 | R-12 à R-18 | Bonne isolation | Garage attenant semi-chauffé |
 | R-18 à R-32 | Haute performance | Garage chauffé, pièce de vie |
 
-**Pour le Québec :** Si votre garage est attenant à la maison, visez au minimum **R-12**. Si vous chauffez votre garage l'hiver, optez pour **R-16 à R-18** — l'économie en chauffage amortit rapidement le coût supplémentaire.
+**Pour le Québec :** Si votre garage est attenant à la maison, visez au minimum **R-12**. Si vous chauffez votre garage l'hiver, optez pour **R-16 à R-18**, l'économie en chauffage amortit rapidement le coût supplémentaire.
 
 ---
 
 ## Les fabricants recommandés
 
-### Clopay — La référence nord-américaine
+### Clopay : la référence nord-américaine
 
 Clopay est le plus grand fabricant de portes de garage en Amérique du Nord. Leur gamme est vaste : des modèles d'entrée de gamme aux portes ultra-premium avec finitions personnalisées.
 
@@ -167,7 +167,7 @@ Clopay est le plus grand fabricant de portes de garage en Amérique du Nord. Leu
 
 ---
 
-### Amarr — Excellent rapport qualité-prix
+### Amarr : excellent rapport qualité-prix
 
 Amarr fabrique des portes de qualité à des prix légèrement inférieurs à Clopay. Très bon choix pour les budgets intermédiaires.
 
@@ -175,9 +175,9 @@ Amarr fabrique des portes de qualité à des prix légèrement inférieurs à Cl
 
 ---
 
-### Wayne Dalton — Innovation et design
+### Wayne Dalton : innovation et design
 
-Wayne Dalton se distingue par ses designs innovants et sa gamme TorqueMaster — un système de ressort intégré dans le tube d'arbre, plus silencieux et plus sécuritaire que les ressorts de torsion traditionnels.
+Wayne Dalton se distingue par ses designs innovants et sa gamme TorqueMaster, un système de ressort intégré dans le tube d'arbre, plus silencieux et plus sécuritaire que les ressorts de torsion traditionnels.
 
 ---
 
@@ -185,11 +185,11 @@ Wayne Dalton se distingue par ses designs innovants et sa gamme TorqueMaster —
 
 | Type de porte | Prix installé |
 |--------------|--------------|
-| Acier non isolé (standard) | 800 $ – 1 500 $ |
-| Acier isolé R-12 à R-16 | 1 200 $ – 2 500 $ |
-| Acier style Carriage House | 1 500 $ – 3 500 $ |
-| Aluminium contemporain avec verre | 2 000 $ – 5 000 $ |
-| Bois massif ou composite | 2 500 $ – 6 000 $ |
+| Acier non isolé (standard) | 800 $ à 1 500 $ |
+| Acier isolé R-12 à R-16 | 1 200 $ à 2 500 $ |
+| Acier style Carriage House | 1 500 $ à 3 500 $ |
+| Aluminium contemporain avec verre | 2 000 $ à 5 000 $ |
+| Bois massif ou composite | 2 500 $ à 6 000 $ |
 
 *Prix pour une porte simple (8 à 9 pieds). Une porte double coûte généralement 60 à 80 % de plus.*
 
@@ -201,4 +201,4 @@ Pour la grande majorité des maisons québécoises, nous recommandons une **port
 
 Si votre budget le permet, un acier calibre 24 avec isolation polyuréthane (plutôt que polystyrène) est nettement supérieur en termes de solidité et de performance thermique.
 
-**Experts Portes de Garage** peut vous guider dans le choix et vous fournir une soumission complète pour la porte et l'installation. Appelez le [438-808-9604](tel:4388089604) — nos techniciens connaissent bien les conditions climatiques de l'Estrie et de la Montérégie et peuvent vous recommander le meilleur modèle pour votre maison.
+**Experts Portes de Garage** peut vous guider dans le choix et vous fournir une soumission complète pour la porte et l'installation. Appelez le [438-808-9604](tel:4388089604), nos techniciens connaissent bien les conditions climatiques de l'Estrie et de la Montérégie et peuvent vous recommander le meilleur modèle pour votre maison.

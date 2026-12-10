@@ -1,5 +1,5 @@
 /**
- * /llms.txt — la fiche de l'entreprise en texte clair, pour les IA.
+ * /llms.txt, la fiche de l'entreprise en texte clair, pour les IA.
  *
  * Les assistants (ChatGPT, Claude, Perplexity, Gemini) lisent de plus en
  * plus ce fichier avant le reste d'un site : il donne les faits sans

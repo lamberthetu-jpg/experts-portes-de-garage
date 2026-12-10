@@ -1,5 +1,5 @@
 /**
- * DONNÉES STRUCTURÉES (JSON-LD) — l'entreprise vue par les machines.
+ * DONNÉES STRUCTURÉES (JSON-LD), l'entreprise vue par les machines.
  *
  * Google, ChatGPT, Claude, Perplexity et Gemini lisent cette fiche pour
  * décider si Experts Portes de Garage est une vraie entreprise, où elle

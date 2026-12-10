@@ -16,7 +16,7 @@ const benefits = [
       </svg>
     ),
     title: "Confort",
-    desc: "Ouverture automatique — plus besoin de descendre de la voiture sous la pluie ou le froid.",
+    desc: "Ouverture automatique, plus besoin de descendre de la voiture sous la pluie ou le froid.",
   },
   {
     icon: (
@@ -56,7 +56,7 @@ const benefits = [
       </svg>
     ),
     title: "Contrôle à distance",
-    desc: "Télécommande, application téléphone, WiFi — ouvrez votre porte de n'importe où.",
+    desc: "Télécommande, application téléphone, WiFi, ouvrez votre porte de n'importe où.",
   },
 ];
 
@@ -157,7 +157,7 @@ const steps = [
   { num: "01", title: "Appel / Contact", desc: "Décrivez le problème ou dites-nous ce que vous cherchez. On est là pour vous orienter." },
   { num: "02", title: "Diagnostic", desc: "On analyse la situation et propose la meilleure solution selon votre budget et vos besoins." },
   { num: "03", title: "Devis", desc: "Vous recevez un prix clair et transparent. Aucun frais caché, aucune surprise." },
-  { num: "04", title: "Service", desc: "On installe, répare ou livre — tout est fait de façon professionnelle et rapide." },
+  { num: "04", title: "Service", desc: "On installe, répare ou livre, tout est fait de façon professionnelle et rapide." },
 ];
 
 const d = ["d1", "d2", "d3", "d4", "d5", "d6"];
@@ -197,7 +197,6 @@ export default function OuvrePortePageContent() {
             <span>/</span>
             <span className="text-white/70">Ouvre-porte de garage</span>
           </nav>
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-3">Installation & réparation</p>
           <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl text-white uppercase leading-tight mb-5">
             Ouvre-porte<br />
             <span className="text-brand">de garage</span>
@@ -220,7 +219,6 @@ export default function OuvrePortePageContent() {
       {/* ── 2. PROBLÈMES COURANTS ── */}
       <section className="bg-[#f5f5f5] py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">On répare ça</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-[#1a1a1a] uppercase text-center mb-10 leading-tight">
             Problèmes courants
           </h2>
@@ -241,14 +239,12 @@ export default function OuvrePortePageContent() {
       {/* ── 3. NOS SERVICES ── */}
       <section className="bg-[#1a1a1a] py-16">
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">Ce qu'on fait</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-white uppercase text-center mb-12 leading-tight">
             Nos services
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {services.map((s, i) => (
               <div key={s.tag} className={`reveal-scale ${d[i]} rounded-2xl p-6 flex flex-col gap-4 ${s.highlight ? "bg-brand shadow-lg shadow-brand/25" : "bg-white/5 border border-white/10"}`}>
-                <span className={`text-xs font-bold uppercase tracking-widest ${s.highlight ? "text-white/70" : "text-brand"}`}>{s.tag}</span>
                 <p className={`font-heading text-lg uppercase leading-tight ${s.highlight ? "text-white" : "text-white"}`}>{s.question}</p>
                 <ul className="flex flex-col gap-2 flex-1">
                   {s.points.map((p) => (
@@ -278,7 +274,6 @@ export default function OuvrePortePageContent() {
       {/* ── 4. POURQUOI UN BON OUVRE-PORTE ── */}
       <section className="bg-white py-16">
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">Les bénéfices</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-[#1a1a1a] uppercase text-center mb-12 leading-tight">
             Pourquoi un bon ouvre-porte?
           </h2>
@@ -304,7 +299,6 @@ export default function OuvrePortePageContent() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
           <div className="flex flex-col md:flex-row items-center gap-10">
             <div className="flex-1 text-center md:text-left">
-              <p className="reveal text-white/70 font-bold text-sm uppercase tracking-widest mb-3">Accessoires</p>
               <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-white uppercase leading-tight mb-4">
                 Télécommandes & accessoires
               </h2>
@@ -326,7 +320,6 @@ export default function OuvrePortePageContent() {
       {/* ── 7. COMMENT ÇA MARCHE ── */}
       <section className="bg-[#1a1a1a] py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">Le processus</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-white uppercase text-center mb-12 leading-tight">
             Comment ça marche?
           </h2>

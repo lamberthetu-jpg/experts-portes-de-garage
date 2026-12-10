@@ -5,7 +5,7 @@ date: "2026-09-09"
 status: "publish"
 type: "page"
 link: "https://expertsportesdegarage.ca/portes-de-garage-farnham/"
-excerpt: "Porte de garage bloquée, ressort ou câble cassé à Farnham? Je me déplace aujourd'hui, urgence 24/7. Réparation, ouvre-porte et installation. Appelez le 438-808-9604."
+excerpt: "Porte de garage bloquée, ressort ou câble cassé à Farnham? On se déplace aujourd'hui, urgence 24/7. Réparation, ouvre-porte et installation. Appelez le 438-808-9604."
 ---
 
 ## RÉPARATION DE PORTES DE GARAGE À FARNHAM

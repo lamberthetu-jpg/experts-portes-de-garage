@@ -53,7 +53,7 @@ export const LANDING = {
 
   /** Réponses FAQ. null = la question est retirée de la page. */
   faq: {
-    soirEtFinDeSemaine: "Oui. Pour une urgence, je me déplace en tout temps, le soir comme la fin de semaine." as string | null,
+    soirEtFinDeSemaine: "Oui. Pour une urgence, on se déplace en tout temps, le soir comme la fin de semaine." as string | null,
     garantie: "Oui. La main-d'œuvre est garantie 90 jours. Pour les pièces, la garantie dépend de la pièce : je vous la précise avant de l'installer." as string | null,
     paiements: null as string | null,          // ex. "Comptant, virement Interac et carte de crédit."
   },

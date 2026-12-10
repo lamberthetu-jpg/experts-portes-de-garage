@@ -69,9 +69,6 @@ export default function MiseAuPoint() {
 
         <div className="relative mx-auto w-full max-w-5xl px-5 pb-12 pt-24 md:py-24">
           <div className="max-w-2xl">
-            <p className="inline-block rounded-md bg-white px-3 py-1 font-heading text-sm uppercase tracking-wide text-brand">
-              Offre d’hiver
-            </p>
             <h1 className="mt-4 font-heading text-[2.1rem] uppercase leading-[1.02] tracking-[0.01em] text-white sm:text-[2.9rem] md:text-[3.3rem]">
               Mise au point de porte de garage : {OFFRE.prix} tout inclus
             </h1>

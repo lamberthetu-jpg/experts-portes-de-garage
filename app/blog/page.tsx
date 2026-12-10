@@ -6,7 +6,7 @@ import { PHONE_HREF, PHONE_DISPLAY } from "@/lib/config";
 const BASE_URL = "https://www.expertsportesdegarage.ca";
 
 export const metadata: Metadata = {
-  title: "Blogue — Conseils portes de garage | Experts Portes de Garage",
+  title: "Blogue : conseils portes de garage | Experts Portes de Garage",
   description:
     "Conseils d'experts sur la réparation, l'entretien et l'installation de portes de garage au Québec. Guides pratiques, prix, et astuces pour prolonger la vie de votre porte.",
   alternates: {
@@ -32,14 +32,11 @@ export default function BlogPage() {
       {/* ── HERO ── */}
       <section className="bg-[#1a1a1a] py-16 md:py-20">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
-          <span className="inline-block bg-brand/15 border border-brand/30 text-brand text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full mb-4">
-            Blogue
-          </span>
           <h1 className="font-heading text-3xl md:text-4xl text-white uppercase mb-4">
             Conseils & Guides pour vos Portes de Garage
           </h1>
           <p className="text-white/70 text-base md:text-lg max-w-2xl mx-auto">
-            Des articles pratiques rédigés par nos techniciens — pour comprendre, prévenir et régler les problèmes de portes de garage au Québec.
+            Des articles pratiques rédigés par nos techniciens, pour comprendre, prévenir et régler les problèmes de portes de garage au Québec.
           </p>
         </div>
       </section>
@@ -64,7 +61,7 @@ export default function BlogPage() {
                     <div className="bg-brand px-6 py-4">
                       <div className="flex items-center justify-between gap-3">
                         <span
-                          className={`text-xs font-semibold uppercase tracking-widest px-2.5 py-1 rounded-full border ${categoryColor}`}
+                          className={`text-xs font-semibold px-2.5 py-1 rounded-full border ${categoryColor}`}
                         >
                           {post.category}
                         </span>

@@ -25,7 +25,7 @@ const reasons = [
       </svg>
     ),
     title: "Économies d'énergie",
-    desc: "Une porte bien isolée réduit les pertes de chaleur en hiver et garde le frais en été — visible directement sur votre facture d'énergie.",
+    desc: "Une porte bien isolée réduit les pertes de chaleur en hiver et garde le frais en été, visible directement sur votre facture d'énergie.",
   },
   {
     icon: (
@@ -55,7 +55,7 @@ const reasons = [
       </svg>
     ),
     title: "Plus pratique",
-    desc: "Ouverture automatique, télécommande, contrôle par application — ouvrez votre porte sans descendre de la voiture, de partout dans le monde.",
+    desc: "Ouverture automatique, télécommande, contrôle par application, ouvrez votre porte sans descendre de la voiture, de partout dans le monde.",
   },
 ];
 
@@ -78,7 +78,7 @@ const steps = [
   {
     num: "04",
     title: "Installation professionnelle",
-    desc: "On s'occupe de tout — démontage de l'ancienne porte, installation, tests complets. Vous repartez avec une porte qui fonctionne parfaitement.",
+    desc: "On s'occupe de tout, démontage de l'ancienne porte, installation, tests complets. Vous repartez avec une porte qui fonctionne parfaitement.",
   },
 ];
 
@@ -154,24 +154,24 @@ const addons = [
 
 const whyUs = [
   { title: "Installation garantie", desc: "Garantie complète sur l'installation et les pièces." },
-  { title: "Travail professionnel", desc: "Pas de bricolage — des techniciens formés et expérimentés." },
+  { title: "Travail professionnel", desc: "Pas de bricolage, des techniciens formés et expérimentés." },
   { title: "Transparence totale", desc: "Pas de frais cachés. Le prix qu'on vous donne est le prix final." },
   { title: "Conseils personnalisés", desc: "On vous aide à choisir selon votre budget et vos besoins réels." },
-  { title: "Service complet", desc: "On enlève l'ancienne porte — vous n'avez rien à faire." },
+  { title: "Service complet", desc: "On enlève l'ancienne porte, vous n'avez rien à faire." },
   { title: "Équipe expérimentée", desc: "Des années d'expérience en installation de portes de garage." },
 ];
 
 const timeline = [
-  { label: "Consultation", time: "30–45 min" },
-  { label: "Retrait de l'ancienne porte", time: "1–2 h" },
-  { label: "Installation de la nouvelle", time: "2–3 h" },
-  { label: "Tests & remise en service", time: "15–30 min" },
+  { label: "Consultation", time: "30 à 45 min" },
+  { label: "Retrait de l'ancienne porte", time: "1 à 2 h" },
+  { label: "Installation de la nouvelle", time: "2 à 3 h" },
+  { label: "Tests & remise en service", time: "15 à 30 min" },
 ];
 
 const faqItems = [
   {
     q: "Ça va coûter combien?",
-    a: "Ça dépend du modèle, du matériau et des options choisis. Appelez-nous pour un devis gratuit et sans obligation — vous saurez le prix exact avant de décider quoi que ce soit.",
+    a: "Ça dépend du modèle, du matériau et des options choisis. Appelez-nous pour un devis gratuit et sans obligation, vous saurez le prix exact avant de décider quoi que ce soit.",
   },
   {
     q: "Vous offrez une garantie?",
@@ -191,7 +191,7 @@ const faqItems = [
   },
   {
     q: "Et si je n'aime pas le prix?",
-    a: "Aucune obligation. Le devis est gratuit. Vous prenez le temps d'y réfléchir et vous décidez quand vous êtes prêt — sans pression.",
+    a: "Aucune obligation. Le devis est gratuit. Vous prenez le temps d'y réfléchir et vous décidez quand vous êtes prêt, sans pression.",
   },
 ];
 
@@ -219,13 +219,12 @@ export default function InstallationPageContent() {
             <span>/</span>
             <span className="text-white/70">Installation de porte</span>
           </nav>
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-3">Service professionnel</p>
           <h1 className="font-heading text-4xl md:text-5xl lg:text-6xl text-white uppercase leading-tight mb-5">
             Installer une nouvelle<br />
             <span className="text-brand">porte de garage</span>
           </h1>
           <p className="text-white/70 text-lg leading-relaxed max-w-xl mb-10">
-            Modernisez votre garage — sécurité améliorée, économies d&apos;énergie et confort au quotidien. Devis gratuit, sans obligation.
+            Modernisez votre garage, sécurité améliorée, économies d&apos;énergie et confort au quotidien. Devis gratuit, sans obligation.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <PlanifierButton className="bg-brand text-white font-heading text-base uppercase px-8 py-4 rounded-xl hover:bg-brand-dark transition-colors shadow-lg shadow-brand/20 tracking-wide">
@@ -242,7 +241,6 @@ export default function InstallationPageContent() {
       {/* ── 2. POURQUOI CHANGER ── */}
       <section className="bg-white py-16">
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">Les vraies raisons</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-[#1a1a1a] uppercase text-center mb-12 leading-tight">
             Pourquoi changer de porte?
           </h2>
@@ -263,7 +261,6 @@ export default function InstallationPageContent() {
       {/* ── 3. LE PROCESSUS ── */}
       <section className="bg-[#1a1a1a] py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">Simple et rapide</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-white uppercase text-center mb-12 leading-tight">
             Comment ça se passe?
           </h2>
@@ -284,7 +281,6 @@ export default function InstallationPageContent() {
       {/* ── 4. TYPES DE PORTES ── */}
       <section className="bg-[#f5f5f5] py-16">
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">Nos options</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-[#1a1a1a] uppercase text-center mb-8 leading-tight">
             Types de portes disponibles
           </h2>
@@ -294,10 +290,9 @@ export default function InstallationPageContent() {
             <p className="absolute bottom-4 left-6 text-white font-heading text-lg uppercase tracking-wide">Trouvez la porte qui correspond à votre maison</p>
           </div>
           <div className="reveal-scale d1 max-w-2xl mx-auto bg-brand rounded-2xl p-8 flex flex-col gap-4 shadow-lg shadow-brand/20">
-            <span className="text-white/70 text-xs font-bold uppercase tracking-widest">Notre spécialité</span>
             <p className="font-heading text-3xl text-white uppercase">Portes sectionnelles</p>
             <p className="text-white/80 text-base leading-relaxed">
-              Composée de panneaux horizontaux qui s&apos;enroulent vers le plafond. Gain de place maximal, silencieuse, excellente isolation — idéale pour presque tous les garages résidentiels.
+              Composée de panneaux horizontaux qui s&apos;enroulent vers le plafond. Gain de place maximal, silencieuse, excellente isolation, idéale pour presque tous les garages résidentiels.
             </p>
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-2">
               {["Silencieuse", "Bien isolée", "Durable"].map((f) => (
@@ -313,7 +308,6 @@ export default function InstallationPageContent() {
       {/* ── 5. CE QUE VOUS POUVEZ AJOUTER ── */}
       <section className="bg-white py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">Options & accessoires</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-[#1a1a1a] uppercase text-center mb-12 leading-tight">
             Ce que vous pouvez ajouter
           </h2>
@@ -336,7 +330,6 @@ export default function InstallationPageContent() {
       {/* ── 6. POURQUOI NOUS CHOISIR ── */}
       <section className="bg-brand py-16">
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-white/70 font-bold text-sm uppercase tracking-widest mb-2 text-center">Confiance & rassurance</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-white uppercase text-center mb-12 leading-tight">
             Pourquoi nous choisir?
           </h2>
@@ -361,7 +354,6 @@ export default function InstallationPageContent() {
       {/* ── 7. COMBIEN DE TEMPS ── */}
       <section className="bg-[#1a1a1a] py-16">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">Timeline réaliste</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-white uppercase text-center mb-12 leading-tight">
             Combien de temps ça prend?
           </h2>
@@ -389,7 +381,6 @@ export default function InstallationPageContent() {
       {/* ── 8. FAQ ── */}
       <section className="bg-white py-16">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">Vos vraies questions</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-[#1a1a1a] uppercase text-center mb-10 leading-tight">
             Foire aux questions
           </h2>

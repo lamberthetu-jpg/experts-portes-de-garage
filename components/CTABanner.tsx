@@ -7,7 +7,7 @@ export default function CTABanner() {
     <section className="bg-white overflow-hidden">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 flex flex-row items-end gap-4">
 
-        {/* Personnage — 40% sur mobile, fixe sur desktop */}
+        {/* Personnage, 40% sur mobile, fixe sur desktop */}
         <div className="w-[40%] md:w-[200px] flex-shrink-0 self-end">
           <Image
             src="/images/personnage_transparent.png"
@@ -18,7 +18,7 @@ export default function CTABanner() {
           />
         </div>
 
-        {/* Texte — 60% sur mobile, flex-1 sur desktop — min-w-0 empêche le débordement */}
+        {/* Texte, 60% sur mobile, flex-1 sur desktop, min-w-0 empêche le débordement */}
         <div className="w-[60%] md:w-auto md:flex-1 min-w-0 flex flex-col items-start gap-3 py-8 md:py-12">
           <h2 className="font-heading text-lg sm:text-xl md:text-3xl text-brand uppercase leading-tight">
             Vous ne savez pas par où commencer?

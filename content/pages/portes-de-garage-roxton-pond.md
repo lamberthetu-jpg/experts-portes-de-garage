@@ -5,12 +5,12 @@ date: "2026-11-19"
 status: "publish"
 type: "page"
 link: "https://expertsportesdegarage.ca/portes-de-garage-roxton-pond/"
-excerpt: "Porte de garage bloquée, ressort ou câble cassé à Roxton Pond? Je me déplace aujourd'hui, urgence 24/7. Réparation, ouvre-porte et installation. Appelez le 438-808-9604."
+excerpt: "Porte de garage bloquée, ressort ou câble cassé à Roxton Pond? On se déplace aujourd'hui, urgence 24/7. Réparation, ouvre-porte et installation. Appelez le 438-808-9604."
 ---
 
 ## RÉPARATION DE PORTE DE GARAGE À ROXTON POND
 
-Vous habitez **Roxton Pond**, autour du lac Roxton ou dans le village? Je suis à quelques minutes, de Granby. Une porte bloquée, un ressort cassé ou une porte qui ne ferme plus : je me déplace aujourd'hui.
+Vous habitez **Roxton Pond**, autour du lac Roxton ou dans le village? On est à quelques minutes, à Granby. Une porte bloquée, un ressort cassé ou une porte qui ne ferme plus : on se déplace aujourd'hui.
 
 Je m'appelle Lambert. On est une petite équipe locale de Granby : quand vous appelez, c'est moi qui réponds, et c'est moi ou mon technicien qui se déplace. Appelez le [438-808-9604](tel:4388089604), 7 jours sur 7.
 

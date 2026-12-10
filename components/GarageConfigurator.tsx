@@ -58,7 +58,7 @@ const MATERIAL_OPTIONS = [
 const INSULATION_OPTIONS = [
   { id: "r16",  label: "R-16",      sub: '1¾"', desc: "Isolation maximale"      },
   { id: "r12",  label: "R-12",      sub: '1⅜"', desc: "Isolation intermédiaire" },
-  { id: "none", label: "Non-isolé", sub: "—",   desc: "Sans isolation"          },
+  { id: "none", label: "Non-isolé", sub: "R-0",  desc: "Sans isolation"          },
 ];
 
 const WINDOW_OPTIONS = [
@@ -155,7 +155,7 @@ function DoorPanel({ style, material, px, py, pw, ph, fill, border, showWindows,
 
   // ── MODERNE ──────────────────────────────────────────────────────────────────
 
-  // Quantum — completely flat, very subtle gradient only
+  // Quantum, completely flat, very subtle gradient only
   if (style === "quantum") {
     return (
       <g>
@@ -167,7 +167,7 @@ function DoorPanel({ style, material, px, py, pw, ph, fill, border, showWindows,
     );
   }
 
-  // Grain de Bois — flat (woodgrain applied via finish overlay)
+  // Grain de Bois, flat (woodgrain applied via finish overlay)
   if (style === "grain_bois") {
     return (
       <g>
@@ -179,7 +179,7 @@ function DoorPanel({ style, material, px, py, pw, ph, fill, border, showWindows,
     );
   }
 
-  // Urbaine — flat with 2 subtle horizontal groove lines
+  // Urbaine, flat with 2 subtle horizontal groove lines
   if (style === "urbaine") {
     return (
       <g>
@@ -197,7 +197,7 @@ function DoorPanel({ style, material, px, py, pw, ph, fill, border, showWindows,
     );
   }
 
-  // Urbaine MR — 5 tight parallel horizontal grooves
+  // Urbaine MR, 5 tight parallel horizontal grooves
   if (style === "urbaine_mr") {
     return (
       <g>
@@ -217,7 +217,7 @@ function DoorPanel({ style, material, px, py, pw, ph, fill, border, showWindows,
     );
   }
 
-  // Rainurée — 3 defined grooves with clear shadow depth
+  // Rainurée, 3 defined grooves with clear shadow depth
   if (style === "rainuree") {
     return (
       <g>
@@ -238,7 +238,7 @@ function DoorPanel({ style, material, px, py, pw, ph, fill, border, showWindows,
     );
   }
 
-  // Multi-Groove — 8 fine parallel horizontal lines
+  // Multi-Groove, 8 fine parallel horizontal lines
   if (style === "multi_groove") {
     return (
       <g>
@@ -258,7 +258,7 @@ function DoorPanel({ style, material, px, py, pw, ph, fill, border, showWindows,
     );
   }
 
-  // Shaker — flat with single recessed frame
+  // Shaker, flat with single recessed frame
   if (style === "shaker") {
     const fi = 7;
     return (
@@ -281,7 +281,7 @@ function DoorPanel({ style, material, px, py, pw, ph, fill, border, showWindows,
     );
   }
 
-  // Shaker XL — larger/thicker recessed frame
+  // Shaker XL, larger/thicker recessed frame
   if (style === "shaker_xl") {
     const fi = 4;
     return (
@@ -306,7 +306,7 @@ function DoorPanel({ style, material, px, py, pw, ph, fill, border, showWindows,
 
   // ── TRADITIONNEL ─────────────────────────────────────────────────────────────
 
-  // Classique — 4-col raised panels
+  // Classique, 4-col raised panels
   if (style === "classique") {
     const cols = 4, segW = iw / cols;
     return (
@@ -323,7 +323,7 @@ function DoorPanel({ style, material, px, py, pw, ph, fill, border, showWindows,
     );
   }
 
-  // Premium — 2-col with double inset and overhead lighting
+  // Premium, 2-col with double inset and overhead lighting
   if (style === "premium") {
     const cols = 2, segW = iw / cols;
     return (
@@ -351,7 +351,7 @@ function DoorPanel({ style, material, px, py, pw, ph, fill, border, showWindows,
     );
   }
 
-  // Premium MX — 3-col raised rectangular panels
+  // Premium MX, 3-col raised rectangular panels
   if (style === "premium_mx") {
     const cols = 3, segW = iw / cols;
     return (
@@ -368,7 +368,7 @@ function DoorPanel({ style, material, px, py, pw, ph, fill, border, showWindows,
     );
   }
 
-  // Premium Select XL — 2 wide flat inset panels per row (matching garex.com reference)
+  // Premium Select XL, 2 wide flat inset panels per row (matching garex.com reference)
   if (style === "premium_xl") {
     const cols = 2, segW = iw / cols;
     return (
@@ -388,7 +388,7 @@ function DoorPanel({ style, material, px, py, pw, ph, fill, border, showWindows,
                     fill="none" stroke={border} strokeWidth="0.5" strokeOpacity="0.22" />
                   {/* Flat inset panel face */}
                   <rect x={x1} y={y1} width={w} height={h} fill={fill} />
-                  {/* Top highlight — light from above */}
+                  {/* Top highlight, light from above */}
                   <line x1={x1} y1={y1} x2={x2} y2={y1}
                     stroke="white" strokeWidth="1.5" strokeOpacity="0.40" />
                   {/* Left highlight */}
@@ -408,7 +408,7 @@ function DoorPanel({ style, material, px, py, pw, ph, fill, border, showWindows,
     );
   }
 
-  // Seigneurie — double overlay molding frame with corner accents
+  // Seigneurie, double overlay molding frame with corner accents
   if (style === "seigneurie") {
     return (
       <g>
@@ -431,7 +431,7 @@ function DoorPanel({ style, material, px, py, pw, ph, fill, border, showWindows,
 
   // ── CHAMPÊTRE ────────────────────────────────────────────────────────────────
 
-  // Vermont — board-and-batten: horizontal board line + vertical battens
+  // Vermont, board-and-batten: horizontal board line + vertical battens
   if (style === "vermont") {
     return (
       <g>
@@ -458,7 +458,7 @@ function DoorPanel({ style, material, px, py, pw, ph, fill, border, showWindows,
     );
   }
 
-  // New Hampshire — 2-col double-inset with bevel
+  // New Hampshire, 2-col double-inset with bevel
   if (style === "new_hampshire") {
     const cols = 2, segW = iw / cols;
     return (
@@ -480,7 +480,7 @@ function DoorPanel({ style, material, px, py, pw, ph, fill, border, showWindows,
     );
   }
 
-  // New Hampshire XL — 11 evenly spaced vertical lines
+  // New Hampshire XL, 11 evenly spaced vertical lines
   if (style === "new_hamp_xl") {
     return (
       <g>
@@ -504,7 +504,7 @@ function DoorPanel({ style, material, px, py, pw, ph, fill, border, showWindows,
 
   // ── RECOUVREMENT ─────────────────────────────────────────────────────────────
 
-  // Port Royal — rectangular border overlay molding (double nested frames)
+  // Port Royal, rectangular border overlay molding (double nested frames)
   if (style === "port_royal") {
     return (
       <g>
@@ -525,7 +525,7 @@ function DoorPanel({ style, material, px, py, pw, ph, fill, border, showWindows,
     );
   }
 
-  // Villeray — 2 uniform rectangular sections with double molding
+  // Villeray, 2 uniform rectangular sections with double molding
   if (style === "villeray") {
     const cols = 2, segW = iw / cols;
     return (
@@ -550,7 +550,7 @@ function DoorPanel({ style, material, px, py, pw, ph, fill, border, showWindows,
     );
   }
 
-  // Mitis — 2-col with rectangular frame + diagonal V-grain pattern
+  // Mitis, 2-col with rectangular frame + diagonal V-grain pattern
   if (style === "mitis") {
     const cols = 2, segW = iw / cols;
     return (
@@ -576,7 +576,7 @@ function DoorPanel({ style, material, px, py, pw, ph, fill, border, showWindows,
     );
   }
 
-  // Lotbinière — diagonal crossed X pattern per section
+  // Lotbinière, diagonal crossed X pattern per section
   if (style === "lotbiniere") {
     const cols = 2, segW = iw / cols;
     return (
@@ -630,7 +630,7 @@ function DoorVisualizer({ style, material, fill, border, windows, finish, widthF
           <stop offset="70%"  stopColor="black" stopOpacity="0.10" />
           <stop offset="100%" stopColor="black" stopOpacity="0.02" />
         </linearGradient>
-        {/* Fine steel horizontal texture — always visible on real doors */}
+        {/* Fine steel horizontal texture, always visible on real doors */}
         <pattern id="steelgrain" x="0" y="0" width="400" height="5" patternUnits="userSpaceOnUse">
           <line x1="0" y1="1"   x2="400" y2="1.2"  stroke="rgba(0,0,0,0.030)" strokeWidth="0.5" />
           <line x1="0" y1="2.8" x2="400" y2="2.6"  stroke="rgba(0,0,0,0.022)" strokeWidth="0.4" />
@@ -648,7 +648,7 @@ function DoorVisualizer({ style, material, fill, border, windows, finish, widthF
             <line x1="0" y1="2"   x2="400" y2="2.2"  stroke="rgba(255,255,255,0.04)" strokeWidth="0.4" />
           </pattern>
         )}
-        {/* Vertical lighting gradient — simulates overhead light source */}
+        {/* Vertical lighting gradient, simulates overhead light source */}
         <linearGradient id="doorLightGrad" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0%"   stopColor="white" stopOpacity="0.09" />
           <stop offset="25%"  stopColor="white" stopOpacity="0.02" />
@@ -679,7 +679,7 @@ function DoorVisualizer({ style, material, fill, border, windows, finish, widthF
       {/* Header */}
       <rect x="0" y="0" width={VW} height={FW + 3} fill="#B8B5AE" />
 
-      {/* Door frame outer track — dark steel channel */}
+      {/* Door frame outer track, dark steel channel */}
       <rect x={FW - 5} y={FW - 5} width={DW + 10} height={DH + 10} fill="#6A6A6A" rx="1" />
       {/* Track inner face */}
       <rect x={FW - 2} y={FW - 2} width={DW + 4} height={DH + 4} fill="#505050" />
@@ -691,7 +691,7 @@ function DoorVisualizer({ style, material, fill, border, windows, finish, widthF
       {/* Door surface base */}
       <rect x={FW} y={FW} width={DW} height={DH} fill={fill} filter="url(#doorshadow)" />
 
-      {/* Steel horizontal grain — always on (simulates real pressed-steel texture) */}
+      {/* Steel horizontal grain, always on (simulates real pressed-steel texture) */}
       {material !== "vitre" && (
         <rect x={FW} y={FW} width={DW} height={DH} fill="url(#steelgrain)" />
       )}
@@ -957,7 +957,7 @@ export default function GarageConfigurator() {
   const insulLabel = INSULATION_OPTIONS.find(i => i.id === insulation)?.label ?? "";
   const winLabel = WINDOW_OPTIONS.find(w => w.id === windows)?.label ?? "";
   const finLabel = FINISH_OPTIONS.find(f => f.id === finish)?.label ?? "";
-  const sizeLabel = `${widthFt} pi × ${heightFt} pi — ${doorType === "single" ? "Simple" : "Double"}`;
+  const sizeLabel = `${widthFt} pi × ${heightFt} pi, ${doorType === "single" ? "Simple" : "Double"}`;
 
   const handleCollectionChange = (col: typeof COLLECTIONS[number]) => {
     setCollection(col);
@@ -1010,7 +1010,6 @@ export default function GarageConfigurator() {
         {/* Page header */}
         <div className="bg-white border-b border-gray-100">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8 md:py-10">
-            <p className="text-brand text-xs font-bold uppercase tracking-widest mb-2">Outil de conception</p>
             <h1 className="font-heading text-3xl md:text-4xl text-[#1a1a1a] uppercase mb-2">
               Configurez votre porte Garex
             </h1>
@@ -1091,7 +1090,7 @@ export default function GarageConfigurator() {
                     >
                       {type === "single" ? "Porte simple" : "Porte double"}
                       <span className="block text-[10px] font-normal text-gray-400 mt-0.5">
-                        {type === "single" ? "6 – 10 pi" : "11 – 16 pi"}
+                        {type === "single" ? "6 à 10 pi" : "11 à 16 pi"}
                       </span>
                     </button>
                   ))}
@@ -1216,7 +1215,7 @@ export default function GarageConfigurator() {
                 {windows !== "none" && (
                   <div className="mt-4">
                     <p className="text-xs font-semibold text-gray-500 uppercase tracking-wide mb-2">
-                      Emplacement — cliquez les panneaux
+                      Emplacement, cliquez les panneaux
                     </p>
                     <div className="flex flex-col gap-1.5">
                       {Array.from({ length: NP }, (_, i) => {

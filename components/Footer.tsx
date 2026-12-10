@@ -79,7 +79,7 @@ export default function Footer() {
             Experts Portes de Garage
           </Link>
           <p className="text-sm leading-relaxed text-gray-400 mb-5">
-            Service local de réparation de portes de garage — Granby &amp; régions.
+            Service local de réparation de portes de garage : Granby &amp; régions.
             Résultats garantis dès la première visite.
           </p>
           <a

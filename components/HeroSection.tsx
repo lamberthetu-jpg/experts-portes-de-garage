@@ -15,7 +15,7 @@ export default function HeroSection() {
   return (
     <section className="relative overflow-hidden">
 
-      {/* Background image — next/image avec preload : c'est l'élément LCP,
+      {/* Background image, next/image avec preload : c'est l'élément LCP,
           un background CSS serait découvert trop tard par le navigateur */}
       <div className="absolute inset-0">
         <Image
@@ -37,7 +37,7 @@ export default function HeroSection() {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-16 pb-0 md:pt-24 md:pb-0">
         <div className="flex flex-col lg:flex-row lg:items-end gap-8 lg:gap-10">
 
-          {/* LEFT — Text */}
+          {/* LEFT : text */}
           <div
             className="flex-1 text-center lg:text-left pb-16 hero-fade-in"
           >
@@ -98,7 +98,7 @@ export default function HeroSection() {
             )}
           </div>
 
-          {/* RIGHT — Services card */}
+          {/* RIGHT : services card */}
           <div
             className="w-full lg:w-auto lg:flex-shrink-0 pb-16 hero-fade-in-delay"
           >
@@ -107,7 +107,7 @@ export default function HeroSection() {
               {/* Card header */}
               <div className="bg-brand px-6 py-4">
                 <p className="text-white font-bold text-sm uppercase tracking-widest">Experts Portes de Garage</p>
-                <p className="text-white/90 text-xs mt-0.5">Bienvenue — on est là pour vous aider</p>
+                <p className="text-white/90 text-xs mt-0.5">Bienvenue, on est là pour vous aider</p>
               </div>
 
               {/* Services list */}

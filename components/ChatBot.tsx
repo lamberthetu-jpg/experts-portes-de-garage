@@ -12,7 +12,7 @@ export default function ChatBot() {
   const [closing, setClosing] = useState(false);
   const [bubble, setBubble] = useState(true);
   const [messages, setMessages] = useState<Message[]>([
-    { role: "assistant", content: "Bonjour! 👋 Je suis Alex, l'assistant d'Experts Portes de Garage. Je peux répondre à vos questions sur nos services, prix et diagnostics. Note : mes conseils sont à titre informatif seulement — pour toute intervention, un technicien qualifié doit évaluer la situation. Comment puis-je vous aider?" },
+    { role: "assistant", content: "Bonjour! 👋 Je suis Alex, l'assistant d'Experts Portes de Garage. Je peux répondre à vos questions sur nos services, prix et diagnostics. Note : mes conseils sont à titre informatif seulement, pour toute intervention, un technicien qualifié doit évaluer la situation. Comment puis-je vous aider?" },
   ]);
   const [input, setInput] = useState("");
   const [loading, setLoading] = useState(false);
@@ -134,7 +134,7 @@ export default function ChatBot() {
         </svg>
       </button>
 
-      {/* ── Chat popover — never fullscreen, anchored above button ── */}
+      {/* ── Chat popover, never fullscreen, anchored above button ── */}
       {open && (
         <div
           className={`epg-chat fixed bottom-[6.5rem] right-4 left-4 sm:left-auto sm:right-5 sm:w-[380px] z-50 rounded-2xl shadow-xl shadow-black/10 flex flex-col bg-white border border-gray-200 overflow-hidden ${closing ? "animate-fade-out" : "animate-fade-in-up"}`}
@@ -162,7 +162,7 @@ export default function ChatBot() {
             </button>
           </div>
 
-          {/* Messages — scrollable area */}
+          {/* Messages, scrollable area */}
           <div
             className="flex-1 overflow-y-auto overscroll-contain bg-gray-50 px-4 py-4 flex flex-col gap-3"
             style={{ minHeight: 0 }}
@@ -199,7 +199,7 @@ export default function ChatBot() {
             <div ref={bottomRef} />
           </div>
 
-          {/* Suggestions — only on first message */}
+          {/* Suggestions, only on first message */}
           {messages.length <= 1 && (
             <div className="bg-gray-50 px-4 pb-2 flex gap-2 flex-wrap flex-shrink-0">
               {SUGGESTIONS.map((s) => (

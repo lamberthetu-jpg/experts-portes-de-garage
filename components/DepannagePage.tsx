@@ -7,11 +7,11 @@ import FaqAccordion from "@/components/FaqAccordion";
 import AvisGoogle from "@/components/AvisGoogle";
 
 /**
- * Test A/B — version B de la page d'urgence. Hypothèse : une page plus courte, à la
+ * Test A/B, version B de la page d'urgence. Hypothèse : une page plus courte, à la
  * première personne, avec le visage de Lambert, la promesse et les prix en haut, et un
  * rappel en 2 champs (sans recherche d'adresse) convertit mieux que la version A.
  * Composant serveur, aucune animation : tout est lisible avant le JavaScript.
- * Mêmes prix et mêmes engagements que la page A — rien de neuf n'est promis ici.
+ * Mêmes prix et mêmes engagements que la page A, rien de neuf n'est promis ici.
  */
 
 const prix = [
@@ -49,7 +49,7 @@ export default function DepannagePage() {
       {/* ── Barre du haut, compacte (remplace l'en-tête du site sur cette page) ── */}
       <div className="bg-[#1a1a1a]">
         <div className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-2.5">
-          <Link href="/" className="shrink-0" aria-label="Experts Portes de Garage — accueil">
+          <Link href="/" className="shrink-0" aria-label="Experts Portes de Garage, accueil">
             <Image src="/images/logo-experts-detoure.png" alt="Experts Portes de Garage" width={120} height={40} className="h-9 w-auto" priority />
           </Link>
           <a href={PHONE_HREF} data-cta="entete" className="flex items-center gap-2 rounded-full bg-brand px-4 py-2 text-sm font-bold text-white">
@@ -63,7 +63,6 @@ export default function DepannagePage() {
         <Image src="/images/hero-urgence-nuit.webp" alt="" fill priority sizes="100vw" className="object-cover object-right opacity-40" />
         <div className="absolute inset-0 bg-gradient-to-b from-black/60 to-black/85" />
         <div className="relative mx-auto max-w-3xl px-4 pb-10 pt-8 text-center md:pt-14">
-          <p className="mb-3 text-xs font-bold uppercase tracking-widest text-brand">Granby et les environs</p>
           <h1 className="font-heading text-3xl uppercase leading-tight text-white md:text-5xl">
             Porte de garage brisée? <span className="text-brand">Appelez-moi.</span>
           </h1>

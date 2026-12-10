@@ -21,7 +21,6 @@ export default function AnimatedSteps() {
           viewport={{ once: true, amount: 0.4 }}
           transition={{ duration: 0.6, ease: "easeOut" }}
         >
-          <p className="text-brand font-bold text-sm uppercase tracking-widest mb-2">Notre processus</p>
           <h2 className="font-heading text-2xl md:text-3xl text-[#1a1a1a] uppercase leading-tight">
             Un remplacement simple, rapide et garanti
           </h2>

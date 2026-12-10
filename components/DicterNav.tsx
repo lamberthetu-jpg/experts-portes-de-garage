@@ -15,7 +15,7 @@ export default function DicterNav() {
     <>
       {/* Desktop top bar */}
       <nav className="hidden md:flex items-center justify-between bg-[#1a1a1a] border-b border-white/10 px-6 py-3 shrink-0">
-        <p className="text-white/30 text-xs uppercase tracking-widest">Experts Portes de Garage — Admin</p>
+        <p className="text-white/30 text-xs uppercase tracking-widest">Experts Portes de Garage : admin</p>
         <div className="flex items-center gap-1">
           {NAV_ITEMS.map((item) => (
             <Link

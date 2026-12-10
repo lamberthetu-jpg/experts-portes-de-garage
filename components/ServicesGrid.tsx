@@ -16,7 +16,7 @@ const services = [
   },
   {
     title: "Nouvelle installation",
-    description: "Modernisez votre maison avec nos services d'installation de portes de garage neuves — toutes marques et styles.",
+    description: "Modernisez votre maison avec nos services d'installation de portes de garage neuves, toutes marques et styles.",
     href: "/installation-de-nouvelle-porte-de-garage",
     icon: (
       <svg className="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.6}>
@@ -91,7 +91,7 @@ export default function ServicesGrid() {
         </h2>
         <p className="text-center text-gray-600 mb-12 max-w-xl mx-auto">
           Peu importe le problème, l&apos;entretien ou l&apos;amélioration
-          recherchée — vous êtes au bon endroit.
+          recherchée, vous êtes au bon endroit.
         </p>
 
         {/* Mobile carousel */}

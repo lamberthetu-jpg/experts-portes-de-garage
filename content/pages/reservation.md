@@ -17,10 +17,10 @@ Nous vous contacterons pour confirmer votre réservation. Pour une intervention 
 
 #### Plages horaires disponibles
 
--   9h00 – 10h00
--   11h00 – 12h00
--   12h00 – 13h00
--   13h00 – 14h00
+-   9h00 à 10h00
+-   11h00 à 12h00
+-   12h00 à 13h00
+-   13h00 à 14h00
 
 #### Intervention rapide
 

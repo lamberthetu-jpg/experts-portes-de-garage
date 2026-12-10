@@ -120,7 +120,7 @@ export default function RappelForm({ source = "granby" }: { source?: SourceRappe
         disabled={envoi}
         className="mt-5 w-full rounded-xl bg-brand px-6 py-4 font-heading text-lg uppercase tracking-wide text-white transition-colors hover:bg-brand-dark disabled:opacity-60"
       >
-        {envoi ? "Envoi en cours..." : "Envoyer — je vous rappelle"}
+        {envoi ? "Envoi en cours..." : "Envoyer, je vous rappelle"}
       </button>
 
       <p className="mt-4 text-center text-sm text-gray-500">

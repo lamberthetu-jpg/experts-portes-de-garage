@@ -150,7 +150,7 @@ export default function BookingModal({ isOpen, onClose }: BookingModalProps) {
       if (place.location) {
         const dist = haversineKm(place.location.latitude, place.location.longitude, 45.3972, -72.7330);
         if (dist > 45) {
-          setErrors(e => ({ ...e, adresse: `Cette adresse est à ${Math.round(dist)} km de Granby — hors de notre zone de service (45 km max). Appelez-nous au 438-808-9604.` }));
+          setErrors(e => ({ ...e, adresse: `Cette adresse est à ${Math.round(dist)} km de Granby, hors de notre zone de service (45 km max). Appelez-nous au 438-808-9604.` }));
         }
       }
     } catch { /* keep typed value */ }
@@ -242,7 +242,7 @@ export default function BookingModal({ isOpen, onClose }: BookingModalProps) {
 
         <div className="bg-brand-dark px-6 py-2.5">
           <p className="text-white/90 text-sm text-center font-medium">
-            Service rapide de porte de garage — Réparation ou remplacement.
+            Service rapide de porte de garage : réparation ou remplacement.
           </p>
         </div>
 
@@ -302,7 +302,7 @@ export default function BookingModal({ isOpen, onClose }: BookingModalProps) {
                 />
               </div>
 
-              {/* Step 1 — Service */}
+              {/* Step 1 : service */}
               {step === 1 && (
                 <div className="flex flex-col gap-2">
                   {errors.service && <p className="text-xs text-red-500 mb-1">{errors.service}</p>}
@@ -332,7 +332,7 @@ export default function BookingModal({ isOpen, onClose }: BookingModalProps) {
                 </div>
               )}
 
-              {/* Step 2 — Adresse */}
+              {/* Step 2 : adresse */}
               {step === 2 && (
                 <div className="flex flex-col gap-4">
                   <Field label="Adresse complète" error={errors.adresse}>
@@ -386,7 +386,7 @@ export default function BookingModal({ isOpen, onClose }: BookingModalProps) {
                 </div>
               )}
 
-              {/* Step 3 — Coordonnées */}
+              {/* Step 3 : coordonnées */}
               {step === 3 && (
                 <div className="flex flex-col gap-4">
                   <Field label="Prénom et Nom" error={errors.nom}>

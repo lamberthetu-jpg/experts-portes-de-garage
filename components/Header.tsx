@@ -33,7 +33,7 @@ export default function Header() {
       {/* Top info bar */}
       <div className="hidden lg:block bg-brand text-white">
         <div className="max-w-7xl mx-auto px-6 py-1.5 flex items-center justify-between text-xs font-medium">
-          <span>Service d&apos;urgence 24/7 — Granby &amp; régions</span>
+          <span>Service d&apos;urgence 24/7 : Granby &amp; régions</span>
           <a href={PHONE_HREF} data-cta="barre_urgence" className="hover:underline font-bold">
             {PHONE_DISPLAY}
           </a>

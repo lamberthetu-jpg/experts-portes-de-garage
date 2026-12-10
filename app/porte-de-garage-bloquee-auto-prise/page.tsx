@@ -12,7 +12,7 @@ const URL_PAGE = "/porte-de-garage-bloquee-auto-prise";
 const TITRE = "Auto prise dans le garage? Porte bloquée à Granby | Urgence 24/7";
 const DESCRIPTION =
   `Porte de garage bloquée et auto prise à l’intérieur, ou porte qui ne ferme plus, à Granby et autour? ` +
-  `Je me déplace aujourd’hui, 7 jours sur 7. ${PHONE_DISPLAY}.`;
+  `On se déplace aujourd’hui, 7 jours sur 7. ${PHONE_DISPLAY}.`;
 
 export const metadata: Metadata = {
   title: TITRE,
@@ -32,10 +32,10 @@ const jsonLd = pageSchema({
 const CONTENU: ContenuLanding = {
   source: "depannage",
   barre: "Porte bloquée, auto prise · Urgence 24/7",
-  h1: "Auto prise dans le garage? Je me déplace aujourd’hui",
+  h1: "Auto prise dans le garage? On se déplace aujourd’hui",
   intro:
     "La porte ne lève plus et votre auto est prise à l’intérieur, ou la porte est restée ouverte " +
-    "et ne ferme plus? Appelez-moi : je me déplace aujourd’hui, 7 jours sur 7, à Granby et autour.",
+    "et ne ferme plus? Appelez-nous : on se déplace aujourd’hui, 7 jours sur 7, à Granby et autour.",
   altHero: "Porte de garage bloquée, auto prise à l’intérieur",
   reassurance: [
     { icone: "horloge", titre: "Aujourd’hui", texte: "7 jours sur 7, urgence 24/7." },

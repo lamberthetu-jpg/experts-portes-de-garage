@@ -29,7 +29,7 @@ const painPoints = [
       </svg>
     ),
     title: "Insectes et nuisibles entrent",
-    desc: "Les petits espaces autour de la porte sont une invitation pour les insectes, les rongeurs et la poussière — même porte fermée.",
+    desc: "Les petits espaces autour de la porte sont une invitation pour les insectes, les rongeurs et la poussière, même porte fermée.",
   },
   {
     icon: (

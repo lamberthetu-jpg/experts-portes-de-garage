@@ -41,7 +41,7 @@ export const metadata: Metadata = {
         url: "/images/maison_garage_v1.webp",
         width: 1200,
         height: 630,
-        alt: "Experts Portes de Garage — Service local en Estrie et Montérégie",
+        alt: "Experts Portes de Garage : service local en Estrie et Montérégie",
       },
     ],
   },

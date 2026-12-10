@@ -2,32 +2,32 @@
 title: "7 signes que votre porte de garage a besoin d'entretien urgent"
 slug: "signes-porte-garage-besoin-entretien"
 date: "2026-04-05"
-excerpt: "Votre porte de garage vous envoie des signaux d'alarme — mais savez-vous les reconnaître? Ces 7 signes indiquent qu'une panne est imminente et qu'il faut agir maintenant."
+excerpt: "Votre porte de garage vous envoie des signaux d'alarme, mais savez-vous les reconnaître? Ces 7 signes indiquent qu'une panne est imminente et qu'il faut agir maintenant."
 category: "Entretien"
 readTime: "6 min"
 ---
 
-Les portes de garage tombent rarement en panne sans avertissement. La plupart du temps, elles envoient des signaux pendant des semaines, voire des mois, avant de lâcher complètement. Le problème, c'est qu'on s'habitue aux petits défauts — le bruit, la lenteur, le courant d'air — jusqu'au matin où la porte ne s'ouvre plus.
+Les portes de garage tombent rarement en panne sans avertissement. La plupart du temps, elles envoient des signaux pendant des semaines, voire des mois, avant de lâcher complètement. Le problème, c'est qu'on s'habitue aux petits défauts, le bruit, la lenteur, le courant d'air, jusqu'au matin où la porte ne s'ouvre plus.
 
 Voici les 7 signes que votre porte de garage vous dit qu'elle a besoin d'attention. Reconnaître ces signaux à temps peut vous éviter une panne complète et une réparation d'urgence beaucoup plus coûteuse.
 
 ---
 
-## Signe 1 — La porte monte et descend lentement
+## Signe 1 : la porte monte et descend lentement
 
 Une porte de garage qui fonctionnait normalement et qui devient progressivement plus lente est un signal clair que quelque chose ne va pas.
 
 **Les causes possibles :**
-- **Ressorts en fin de vie** — Les ressorts fournissent moins d'assistance, le moteur force davantage.
-- **Roulettes usées** — Une friction accrue ralentit la porte.
-- **Manque de lubrification** — Les pièces sèches créent de la résistance.
-- **Problème de moteur** — L'engrenage ou le variateur de vitesse se dégrade.
+- **Ressorts en fin de vie** : les ressorts fournissent moins d'assistance, le moteur force davantage.
+- **Roulettes usées** : une friction accrue ralentit la porte.
+- **Manque de lubrification** : les pièces sèches créent de la résistance.
+- **Problème de moteur** : l'engrenage ou le variateur de vitesse se dégrade.
 
-**Pourquoi agir maintenant :** Une porte qui ralentit progressivement finit par ne plus s'ouvrir du tout. Le moteur qui force à chaque cycle s'use beaucoup plus vite — ce qui transforme une réparation de 150 $ en un remplacement de moteur à 500 $.
+**Pourquoi agir maintenant :** Une porte qui ralentit progressivement finit par ne plus s'ouvrir du tout. Le moteur qui force à chaque cycle s'use beaucoup plus vite, ce qui transforme une réparation de 150 $ en un remplacement de moteur à 500 $.
 
 ---
 
-## Signe 2 — La porte fait des bruits inhabituels
+## Signe 2 : la porte fait des bruits inhabituels
 
 Un peu de bruit est normal pour une porte de garage. Mais certains sons sont des signaux d'alarme :
 
@@ -41,11 +41,11 @@ Un peu de bruit est normal pour une porte de garage. Mais certains sons sont des
 
 **Raclement métallique** → roulette sortie de son rail ou panneau déformé qui frotte.
 
-**Pourquoi agir maintenant :** Les bruits sont des symptômes. Ignorer un symptôme n'élimine pas la cause — ça la laisse s'aggraver jusqu'à la panne totale.
+**Pourquoi agir maintenant :** Les bruits sont des symptômes. Ignorer un symptôme n'élimine pas la cause, ça la laisse s'aggraver jusqu'à la panne totale.
 
 ---
 
-## Signe 3 — La porte ne reste pas ouverte à mi-hauteur
+## Signe 3 : la porte ne reste pas ouverte à mi-hauteur
 
 Voici un test simple à faire maintenant. Déconnectez votre ouvre-porte (tirez la corde rouge pour passer en mode manuel), ouvrez la porte à mi-hauteur, et lâchez-la.
 
@@ -59,9 +59,9 @@ Dans les deux cas, le déséquilibre signifie que votre moteur compense à chaqu
 
 ---
 
-## Signe 4 — Le coupe-froid est en mauvais état
+## Signe 4 : le coupe-froid est en mauvais état
 
-Souvent ignoré, le coupe-froid est pourtant crucial — surtout au Québec.
+Souvent ignoré, le coupe-froid est pourtant crucial, surtout au Québec.
 
 **Signes d'un coupe-froid défaillant :**
 - Vous sentez l'air froid entrer par le bas de la porte
@@ -74,13 +74,13 @@ Souvent ignoré, le coupe-froid est pourtant crucial — surtout au Québec.
 - Humidité dans le garage qui accélère la rouille sur la porte, les ressorts et les câbles
 - Risque de gel du coupe-froid qui colle au sol par grand froid
 
-Un remplacement de coupe-froid coûte entre 100 $ et 200 $ — c'est l'une des réparations les plus abordables et les plus rentables.
+Un remplacement de coupe-froid coûte entre 100 $ et 200 $, c'est l'une des réparations les plus abordables et les plus rentables.
 
 ---
 
-## Signe 5 — La porte monte d'un côté plus vite que l'autre
+## Signe 5 : la porte monte d'un côté plus vite que l'autre
 
-Si vous regardez votre porte s'ouvrir et que vous remarquez qu'elle monte de façon asymétrique — un côté plus haut que l'autre — il y a un problème de câble ou de ressort.
+Si vous regardez votre porte s'ouvrir et que vous remarquez qu'elle monte de façon asymétrique, un côté plus haut que l'autre, il y a un problème de câble ou de ressort.
 
 **Ce qui se passe :** Chaque côté de la porte est tiré par un câble (et parfois par un ressort d'extension). Si l'un des deux est plus tendu, plus court, ou si un ressort est plus usé que l'autre, la porte monte en biais.
 
@@ -93,7 +93,7 @@ C'est un problème qui s'aggrave rapidement. À la première occasion, faites-le
 
 ---
 
-## Signe 6 — La porte s'ouvre ou se ferme partiellement puis s'arrête
+## Signe 6 : la porte s'ouvre ou se ferme partiellement puis s'arrête
 
 Ce comportème erratique peut avoir plusieurs causes :
 
@@ -107,9 +107,9 @@ Ce comportème erratique peut avoir plusieurs causes :
 
 ---
 
-## Signe 7 — La porte a plus de 15 ans
+## Signe 7 : la porte a plus de 15 ans
 
-Pas un bruit, pas un problème visible — mais votre porte a 15, 20 ans ou plus. C'est aussi un signal.
+Pas un bruit, pas un problème visible, mais votre porte a 15, 20 ans ou plus. C'est aussi un signal.
 
 **Pourquoi c'est important :**
 - Les ressorts standard durent 7 à 10 ans. S'ils n'ont jamais été remplacés, ils sont en fin de vie.
@@ -123,14 +123,14 @@ Un entretien complet sur une vieille porte peut lui donner 5 à 10 ans de plus. 
 
 ## Quoi faire si vous reconnaissez un de ces signes
 
-**1. Ne l'ignorez pas.** Les problèmes mécaniques ne se règlent pas seuls — ils s'aggravent.
+**1. Ne l'ignorez pas.** Les problèmes mécaniques ne se règlent pas seuls, ils s'aggravent.
 
 **2. Faites une inspection visuelle.** Regardez l'état des ressorts, des câbles, des roulettes et du coupe-froid.
 
 **3. Appelez un technicien pour un diagnostic.** Un professionnel peut souvent évaluer le problème par téléphone et vous donner une estimation avant même de se déplacer.
 
-**4. Planifiez l'entretien avant l'hiver.** Si vous lisez ceci à l'automne, c'est le meilleur moment pour agir — avant les grands froids qui aggravent tout.
+**4. Planifiez l'entretien avant l'hiver.** Si vous lisez ceci à l'automne, c'est le meilleur moment pour agir, avant les grands froids qui aggravent tout.
 
 ---
 
-Chez **Experts Portes de Garage**, nous offrons un service d'inspection et d'entretien dans toute l'Estrie et la Montérégie. Si vous reconnaissez un de ces 7 signes, appelez-nous au [438-808-9604](tel:4388089604) — mieux vaut régler le problème maintenant que d'être bloqué dehors par -20 °C.
+Chez **Experts Portes de Garage**, nous offrons un service d'inspection et d'entretien dans toute l'Estrie et la Montérégie. Si vous reconnaissez un de ces 7 signes, appelez-nous au [438-808-9604](tel:4388089604), mieux vaut régler le problème maintenant que d'être bloqué dehors par -20 °C.

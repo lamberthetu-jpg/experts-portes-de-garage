@@ -5,12 +5,12 @@ date: "2026-11-19"
 status: "publish"
 type: "page"
 link: "https://expertsportesdegarage.ca/portes-de-garage-shefford/"
-excerpt: "Porte de garage bloquée, ressort ou câble cassé à Shefford? Je me déplace aujourd'hui, urgence 24/7. Réparation, ouvre-porte et installation. Appelez le 438-808-9604."
+excerpt: "Porte de garage bloquée, ressort ou câble cassé à Shefford? On se déplace aujourd'hui, urgence 24/7. Réparation, ouvre-porte et installation. Appelez le 438-808-9604."
 ---
 
 ## RÉPARATION DE PORTE DE GARAGE À SHEFFORD
 
-Vous habitez **Shefford**, au pied du mont Shefford, entre Granby et Bromont? Je suis à quelques minutes de chez vous. Une porte bloquée, un ressort cassé ou une auto prise dans le garage : je me déplace aujourd'hui.
+Vous habitez **Shefford**, au pied du mont Shefford, entre Granby et Bromont? On est à quelques minutes de chez vous. Une porte bloquée, un ressort cassé ou une auto prise dans le garage : on se déplace aujourd'hui.
 
 Je m'appelle Lambert. On est une petite équipe locale de Granby : quand vous appelez, c'est moi qui réponds, et c'est moi ou mon technicien qui se déplace. Appelez le [438-808-9604](tel:4388089604), 7 jours sur 7.
 

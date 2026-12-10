@@ -44,10 +44,10 @@ const EMPTY_FORM: FormData = {
 };
 
 const SEAL_OPTIONS = [
-  { id: "bas",      label: "Joint de bas de porte",            desc: "La bande de caoutchouc au bas de votre porte qui touche le sol — empêche l'air, l'eau et les insectes d'entrer." },
-  { id: "lateraux", label: "Joints latéraux et de tête",       desc: "Les bandes sur les côtés et en haut du cadre de porte — scellent les espaces entre la porte et le garage." },
+  { id: "bas",      label: "Joint de bas de porte",            desc: "La bande de caoutchouc au bas de votre porte qui touche le sol, empêche l'air, l'eau et les insectes d'entrer." },
+  { id: "lateraux", label: "Joints latéraux et de tête",       desc: "Les bandes sur les côtés et en haut du cadre de porte, scellent les espaces entre la porte et le garage." },
   { id: "reteneur", label: "Reteneur du bas",                  desc: "La pièce en aluminium ou en plastique fixée au bas de la porte qui retient le joint en caoutchouc en place." },
-  { id: "inconnu",  label: "Je ne sais pas / Inspection complète", desc: "Notre technicien inspecte tout et vous recommande ce qui doit être remplacé — sans frais cachés." },
+  { id: "inconnu",  label: "Je ne sais pas / Inspection complète", desc: "Notre technicien inspecte tout et vous recommande ce qui doit être remplacé, sans frais cachés." },
 ];
 
 const CONDITION_OPTIONS = [
@@ -180,7 +180,7 @@ export default function WeatherSealBookingModal({ isOpen, onClose }: WeatherSeal
       if (place.location) {
         const dist = haversineKm(place.location.latitude, place.location.longitude, 45.3972, -72.7330);
         if (dist > 45) {
-          setErrors(e => ({ ...e, adresse: `Cette adresse est à ${Math.round(dist)} km de Granby — hors de notre zone de service (45 km max). Appelez-nous au 438-808-9604.` }));
+          setErrors(e => ({ ...e, adresse: `Cette adresse est à ${Math.round(dist)} km de Granby, hors de notre zone de service (45 km max). Appelez-nous au 438-808-9604.` }));
         }
       }
     } catch { /* keep typed value */ }
@@ -299,7 +299,7 @@ export default function WeatherSealBookingModal({ isOpen, onClose }: WeatherSeal
         </div>
         <div className="bg-brand-dark px-6 py-2.5">
           <p className="text-white/90 text-sm text-center font-medium">
-            Visite d&apos;installation — contrat signé sur place
+            Visite d&apos;installation, contrat signé sur place
           </p>
         </div>
 
@@ -350,7 +350,7 @@ export default function WeatherSealBookingModal({ isOpen, onClose }: WeatherSeal
                 <div className="h-full bg-brand rounded-full transition-all duration-500 ease-out" style={{ width: `${(step / TOTAL_STEPS) * 100}%` }} />
               </div>
 
-              {/* ── Step 1 — Seal selection ── */}
+              {/* ── Step 1 : seal selection ── */}
               {step === 1 && (
                 <div className="flex flex-col gap-5">
                   {/* Intro: 3 types of seals with images */}
@@ -399,7 +399,7 @@ export default function WeatherSealBookingModal({ isOpen, onClose }: WeatherSeal
                 </div>
               )}
 
-              {/* ── Step 2 — Measurements & price ── */}
+              {/* ── Step 2 : measurements & price ── */}
               {step === 2 && (
                 <div className="flex flex-col gap-5">
                   {!onlyInconnu && (
@@ -462,7 +462,7 @@ export default function WeatherSealBookingModal({ isOpen, onClose }: WeatherSeal
                         </div>
                       </div>
 
-                      {/* Color picker — only for lateraux / tete */}
+                      {/* Color picker, only for lateraux / tete */}
                       {needsColor && (
                         <div>
                           <p className="text-sm font-semibold text-gray-700 mb-1">Couleur du coupe-froid</p>
@@ -506,11 +506,11 @@ export default function WeatherSealBookingModal({ isOpen, onClose }: WeatherSeal
                         </div>
                       )}
 
-                      {/* Custom color — price unknown */}
+                      {/* Custom color, price unknown */}
                       {hasCustomColor && (
                         <div className="bg-amber-50 border border-amber-200 rounded-xl p-4 text-sm text-amber-800">
                           <p className="font-semibold mb-0.5">Prix à confirmer</p>
-                          <p className="text-xs text-amber-700 leading-relaxed">Le prix des joints latéraux dépend de la couleur — notre technicien vous confirmera le montant exact lors du rendez-vous.</p>
+                          <p className="text-xs text-amber-700 leading-relaxed">Le prix des joints latéraux dépend de la couleur, notre technicien vous confirmera le montant exact lors du rendez-vous.</p>
                         </div>
                       )}
 
@@ -555,7 +555,7 @@ export default function WeatherSealBookingModal({ isOpen, onClose }: WeatherSeal
                 </div>
               )}
 
-              {/* ── Step 3 — Address ── */}
+              {/* ── Step 3 : address ── */}
               {step === 3 && (
                 <div className="flex flex-col gap-4">
                   <Field label="Adresse complète" error={errors.adresse}>
@@ -597,7 +597,7 @@ export default function WeatherSealBookingModal({ isOpen, onClose }: WeatherSeal
                 </div>
               )}
 
-              {/* ── Step 4 — Contact ── */}
+              {/* ── Step 4 : contact ── */}
               {step === 4 && (
                 <div className="flex flex-col gap-4">
                   <Field label="Prénom et Nom" error={errors.nom}>
@@ -625,7 +625,7 @@ export default function WeatherSealBookingModal({ isOpen, onClose }: WeatherSeal
                         {form.wantQuote && <svg className="w-3 h-3 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={3}><path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" /></svg>}
                       </div>
                       <div>
-                        <p className={`text-sm font-semibold ${form.wantQuote ? "text-brand" : "text-gray-700"}`}>Je suis prêt à commander — recevoir ma soumission PDF</p>
+                        <p className={`text-sm font-semibold ${form.wantQuote ? "text-brand" : "text-gray-700"}`}>Je suis prêt à commander, recevoir ma soumission PDF</p>
                         <p className="text-xs text-gray-400 mt-0.5 leading-relaxed">Vous recevrez une soumission PDF ({(total * 1.14975).toFixed(2)} $ taxes incluses) pour approuver et payer par Interac avant la visite d&apos;installation.</p>
                       </div>
                     </button>

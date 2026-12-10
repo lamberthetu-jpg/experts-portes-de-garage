@@ -121,7 +121,7 @@ export default async function BlogPostPage(props: PageProps<"/blog/[slug]">) {
           </nav>
 
           <div className="flex items-center gap-3 mb-4 flex-wrap">
-            <span className="bg-brand/15 border border-brand/30 text-brand text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full">
+            <span className="bg-brand/15 border border-brand/30 text-brand text-xs font-semibold px-3 py-1 rounded-full">
               {post.category}
             </span>
             <span className="text-white/50 text-xs">{post.readTime} de lecture</span>
@@ -241,9 +241,6 @@ export default async function BlogPostPage(props: PageProps<"/blog/[slug]">) {
                   href={`/blog/${related.slug}`}
                   className="group bg-white rounded-2xl border border-gray-200 p-5 hover:shadow-md hover:-translate-y-1 transition-all"
                 >
-                  <span className="text-xs font-semibold uppercase tracking-widest text-brand mb-2 block">
-                    {related.category}
-                  </span>
                   <h3 className="font-bold text-[#1a1a1a] text-sm leading-snug group-hover:text-brand transition-colors mb-2">
                     {related.title}
                   </h3>

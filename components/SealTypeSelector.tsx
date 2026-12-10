@@ -6,7 +6,7 @@ const sealTypes = [
   {
     id: "bas",
     label: "Joint de bas de porte",
-    desc: "Le caoutchouc fixé au bas du panneau inférieur. Amortit le contact avec le sol et bloque les infiltrations. Le plus sollicité — et le plus souvent à remplacer.",
+    desc: "Le caoutchouc fixé au bas du panneau inférieur. Amortit le contact avec le sol et bloque les infiltrations. Le plus sollicité, et le plus souvent à remplacer.",
     detail: "Ce joint absorbe les chocs à chaque ouverture et fermeture. Il est en contact direct avec le sol, la neige et l'eau. Un joint de bas de porte usé laisse passer l'air froid, l'eau et les insectes sous la porte.",
     image: "/images/coupe-froid/joint_de_bas_de_portes_v2.webp",
   },
@@ -14,7 +14,7 @@ const sealTypes = [
     id: "lateraux",
     label: "Joints latéraux et de tête",
     desc: "Bandes d'étanchéité le long des montants verticaux et du haut du cadre. Empêchent l'air et l'eau de s'infiltrer sur les côtés et par le dessus.",
-    detail: "Les joints latéraux et de tête forment un seul et même produit qui court sur les trois côtés du cadre. Souvent négligés, leur dégradation crée des courants d'air sur toute la hauteur et la largeur de la porte — particulièrement visible en hiver.",
+    detail: "Les joints latéraux et de tête forment un seul et même produit qui court sur les trois côtés du cadre. Souvent négligés, leur dégradation crée des courants d'air sur toute la hauteur et la largeur de la porte, particulièrement visible en hiver.",
     image: "/images/coupe-froid/coupe_froid_de_cote.jpg",
   },
   {
@@ -32,9 +32,8 @@ export default function SealTypeSelector() {
   return (
     <section className="bg-white py-16">
       <div className="max-w-4xl mx-auto px-4 sm:px-6">
-        <p className="text-brand font-bold text-sm uppercase tracking-widest mb-2">Ce que nous remplaçons</p>
         <h2 className="font-heading text-2xl md:text-3xl text-[#1a1a1a] uppercase mb-4 leading-tight">
-          Tous les types de joints — Une étanchéité complète à 360°
+          Tous les types de joints : une étanchéité complète à 360°
         </h2>
         <p className="text-gray-600 mb-8 leading-relaxed">
           Un garage vraiment étanche nécessite des joints en bon état sur tous les côtés de la porte. Cliquez sur un type pour en savoir plus.

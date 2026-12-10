@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/config";
 
 export const metadata: Metadata = {
-  title: "Page introuvable — Experts Portes de Garage",
+  title: "Page introuvable | Experts Portes de Garage",
 };
 
 export default function NotFound() {

@@ -5,7 +5,7 @@ date: "2026-11-19"
 status: "publish"
 type: "page"
 link: "https://expertsportesdegarage.ca/portes-de-garage-saint-cesaire/"
-excerpt: "Porte de garage bloquée, ressort ou câble cassé à Saint-Césaire? Je me déplace aujourd'hui, urgence 24/7. Réparation, ouvre-porte et installation. Appelez le 438-808-9604."
+excerpt: "Porte de garage bloquée, ressort ou câble cassé à Saint-Césaire? On se déplace aujourd'hui, urgence 24/7. Réparation, ouvre-porte et installation. Appelez le 438-808-9604."
 ---
 
 ## RÉPARATION DE PORTE DE GARAGE À SAINT-CÉSAIRE

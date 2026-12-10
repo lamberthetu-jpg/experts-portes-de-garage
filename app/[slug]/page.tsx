@@ -203,7 +203,7 @@ export default async function SlugPage(props: PageProps<"/[slug]">) {
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 pt-14 md:pt-20 pb-10">
           <div className="flex flex-col lg:flex-row items-start gap-10 lg:gap-14">
-            {/* Left — title + excerpt */}
+            {/* Left, title + excerpt */}
             <div className="flex-1 text-center lg:text-left">
               <nav className="text-sm text-white/60 mb-5 flex items-center gap-2 justify-center lg:justify-start">
                 <Link href="/" className="hover:text-white transition-colors">
@@ -236,7 +236,7 @@ export default async function SlugPage(props: PageProps<"/[slug]">) {
               )}
             </div>
 
-            {/* Right — booking card */}
+            {/* Right, booking card */}
             <div className="w-full lg:min-w-[420px] lg:w-[420px] shrink-0">
               <div className="bg-white rounded-2xl overflow-hidden shadow-2xl">
                 <div className="bg-brand px-5 py-4 flex items-center justify-between gap-3">
@@ -253,7 +253,7 @@ export default async function SlugPage(props: PageProps<"/[slug]">) {
                 </div>
                 <div className="bg-brand-dark px-5 py-2">
                   <p className="text-white/90 text-xs text-center font-medium">
-                    Service rapide de porte de garage — Réparation ou remplacement.
+                    Service rapide de porte de garage : réparation ou remplacement.
                   </p>
                 </div>
                 <div className="px-5 pt-4 pb-4">
@@ -278,7 +278,7 @@ export default async function SlugPage(props: PageProps<"/[slug]">) {
         <section className="bg-[#1a1a1a] py-10">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
             <h2 className="font-heading text-2xl md:text-3xl text-white uppercase leading-tight mb-3">
-              Porte bloquée{villeCourte ? ` à ${villeCourte}` : ""}? Je me déplace aujourd&apos;hui
+              Porte bloquée{villeCourte ? ` à ${villeCourte}` : ""}? On se déplace aujourd&apos;hui
             </h2>
             <p className="text-white/70 text-sm md:text-base mb-6">
               Urgence 24/7, 7 jours sur 7. Sortie d&apos;urgence 400 $, première heure comprise. Si ça peut attendre à demain, c&apos;est le taux normal.

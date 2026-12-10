@@ -10,15 +10,21 @@ import AnimatedPainPoints from "@/components/AnimatedPainPoints";
 import AnimatedSteps from "@/components/AnimatedSteps";
 import { WeatherSealBookingProvider } from "@/context/WeatherSealBookingContext";
 import { PHONE_DISPLAY, PHONE_HREF } from "@/lib/config";
+import { LANDING } from "@/lib/landing-granby";
+
+// La note de la fiche Google, calculée sur la liste des avis : reste à jour toute seule (avant : « 23 avis » écrit à la main, figé au 29 oct.).
+const NOTE_GOOGLE = (LANDING.avis.reduce((t, a) => t + a.etoiles, 0) / LANDING.avis.length)
+  .toFixed(1)
+  .replace(".", ",");
 
 const HERO_BG =
   "/images/coupe-froid/page_coupe_froid_background.webp";
 const LOGO_SRC = "/images/logo_experts.png";
 
 export const metadata: Metadata = {
-  title: "Remplacement de coupe-froid de porte de garage — Experts Portes de Garage",
+  title: "Remplacement de coupe-froid de porte de garage | Experts Portes de Garage",
   description:
-    "Votre coupe-froid est usé, craquelé ou décollé? Nos techniciens remplacent rapidement les joints d'étanchéité pour protéger votre garage du froid, de l'humidité et des infiltrations — Estrie et Montérégie.",
+    "Votre coupe-froid est usé, craquelé ou décollé? Nos techniciens remplacent rapidement les joints d'étanchéité pour protéger votre garage du froid, de l'humidité et des infiltrations : Estrie et Montérégie.",
   openGraph: {
     title: "Remplacement de Coupe-Froid de Porte de Garage",
     description: "Coupe-froid usé ou décollé? Nos techniciens interviennent rapidement pour protéger votre garage du froid et de l'humidité.",
@@ -81,7 +87,7 @@ export default function RemplacementCoupeFroidPage() {
               </h1>
 
               <p className="text-white/75 text-base md:text-lg leading-relaxed max-w-lg mx-auto lg:mx-0 mb-8">
-                Nos techniciens remplacent tous vos coupe-froids en moins d&apos;une heure — joints de bas, latéraux, de tête et reteneuse. Travail garanti, déplacement inclus.
+                Nos techniciens remplacent tous vos coupe-froids en moins d&apos;une heure, joints de bas, latéraux, de tête et reteneuse. Travail garanti, déplacement inclus.
               </p>
 
               {/* Trust row */}
@@ -130,7 +136,7 @@ export default function RemplacementCoupeFroidPage() {
               </div>
             </div>
 
-            {/* ── Right — Offer card ── */}
+            {/* ── Right : offer card ── */}
             <div className="w-full lg:w-[420px] shrink-0">
               <div className="bg-white rounded-2xl overflow-hidden shadow-[0_20px_60px_rgba(0,0,0,0.5)]">
 
@@ -193,8 +199,8 @@ export default function RemplacementCoupeFroidPage() {
                   </svg>
                 ))}
               </div>
-              <span className="font-bold text-gray-800">5,0/5</span>
-              <span>sur Google · 23 avis</span>
+              <span className="font-bold text-gray-800">{NOTE_GOOGLE}/5</span>
+              <span>sur Google · {LANDING.avis.length} avis</span>
             </div>
             <div className="hidden sm:block w-px h-5 bg-gray-200" />
             <div className="flex items-center gap-2">
@@ -251,14 +257,14 @@ export default function RemplacementCoupeFroidPage() {
                 <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
               </svg>
               <p className="font-heading text-white uppercase text-sm">Travail garanti</p>
-              <p className="text-gray-400 text-xs">Matériaux EPDM et vinyle renforcé — durée de vie de 8 à 15 ans</p>
+              <p className="text-gray-400 text-xs">Matériaux EPDM et vinyle renforcé, durée de vie de 8 à 15 ans</p>
             </div>
             <div className="flex flex-col items-center gap-2">
               <svg className="w-8 h-8 text-brand" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.8}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
               </svg>
               <p className="font-heading text-white uppercase text-sm">Intervention rapide</p>
-              <p className="text-gray-400 text-xs">Disponibles 7 jours sur 7 — Réponse le jour même dans la plupart des cas</p>
+              <p className="text-gray-400 text-xs">Disponibles 7 jours sur 7 : réponse le jour même dans la plupart des cas</p>
             </div>
           </div>
         </div>

@@ -1,8 +1,8 @@
 ---
-title: "Comment entretenir sa porte de garage en hiver au Québec — Guide complet"
+title: "Comment entretenir sa porte de garage en hiver au Québec : guide complet"
 slug: "entretien-porte-garage-hiver-quebec"
 date: "2026-04-05"
-excerpt: "Portes qui collent, ressorts qui cassent, moteurs qui forcent — l'hiver québécois est brutal pour votre porte de garage. Voici comment la préparer et l'entretenir pour passer la saison sans problème."
+excerpt: "Portes qui collent, ressorts qui cassent, moteurs qui forcent, l'hiver québécois est brutal pour votre porte de garage. Voici comment la préparer et l'entretenir pour passer la saison sans problème."
 category: "Entretien"
 readTime: "9 min"
 ---
@@ -21,13 +21,13 @@ Avant de parler de solutions, comprenons le problème.
 
 **Le coupe-froid gèle au sol.** Par temps très froid, le bas de porte peut littéralement geler collé au béton du garage. Forcer l'ouverture peut déchirer le coupe-froid, voire endommager les câbles ou les ressorts.
 
-**L'humidité cause la rouille.** La neige qui fond sur la porte, l'eau qui s'infiltre, l'humidité condensée — tout ça accélère la corrosion des ressorts, des câbles et des charnières.
+**L'humidité cause la rouille.** La neige qui fond sur la porte, l'eau qui s'infiltre, l'humidité condensée, tout ça accélère la corrosion des ressorts, des câbles et des charnières.
 
 **Le moteur surchauffe.** Avec un ressort affaibli par le froid, le moteur doit compenser. À répétition, ça use prématurément le moteur et peut griller l'engrenage.
 
 ---
 
-## Entretien d'automne — Avant les premiers gels
+## Entretien d'automne : avant les premiers gels
 
 C'est le moment le plus important. Un entretien complet en octobre ou novembre peut vous éviter toutes les pannes hivernales.
 
@@ -35,19 +35,19 @@ C'est le moment le plus important. Un entretien complet en octobre ou novembre p
 
 Prenez 10 minutes pour examiner votre porte avant que l'hiver commence.
 
-**Ressorts :** Cherchez des signes de rouille, de fissures, ou d'un espacement inégal entre les spires. Si un ressort semble usé ou rouillé, c'est le moment de le remplacer — pas en plein mois de janvier.
+**Ressorts :** Cherchez des signes de rouille, de fissures, ou d'un espacement inégal entre les spires. Si un ressort semble usé ou rouillé, c'est le moment de le remplacer, pas en plein mois de janvier.
 
-**Câbles :** Les câbles doivent être bien tendus et sans effilochage visible. Un câble effiloché va casser — c'est une question de temps.
+**Câbles :** Les câbles doivent être bien tendus et sans effilochage visible. Un câble effiloché va casser, c'est une question de temps.
 
 **Roulettes :** Faites rouler la porte manuellement (après avoir déconnecté le moteur). Elle doit monter et descendre sans résistance. Des roulettes qui craquent ou grincent fort doivent être remplacées.
 
 **Charnières :** Cherchez des fissures, surtout autour des trous de vis. Une charnière craquée peut se briser et faire sortir la porte de ses rails.
 
-**Coupe-froid :** Vérifiez l'état du bas de porte. S'il est craquelé, dur, ou incomplet, remplacez-le avant l'hiver — c'est quelques dizaines de dollars qui vous évitent de chauffer le froid pendant 6 mois.
+**Coupe-froid :** Vérifiez l'état du bas de porte. S'il est craquelé, dur, ou incomplet, remplacez-le avant l'hiver, c'est quelques dizaines de dollars qui vous évitent de chauffer le froid pendant 6 mois.
 
 ### 2. Lubrifiez tous les points de friction
 
-C'est l'étape la plus importante et la plus négligée. Utilisez un **lubrifiant spécialisé pour portes de garage** (évitez le WD-40 — ce n'est pas un lubrifiant, c'est un dégraissant).
+C'est l'étape la plus importante et la plus négligée. Utilisez un **lubrifiant spécialisé pour portes de garage** (évitez le WD-40, ce n'est pas un lubrifiant, c'est un dégraissant).
 
 **Ce qu'il faut lubrifier :**
 - Les ressorts de torsion (appliquez le long de toute la longueur)
@@ -84,11 +84,11 @@ En plus du bas de porte, vérifiez les joints latéraux et supérieur. Ces joint
 
 ### 5. Testez les dispositifs de sécurité
 
-Avant l'hiver, vérifiez que vos capteurs de sécurité fonctionnent correctement. Placez un objet sur le sol sous la porte et déclenchez la fermeture — la porte doit s'arrêter et remonter automatiquement. Si ce n'est pas le cas, le capteur doit être réajusté ou remplacé.
+Avant l'hiver, vérifiez que vos capteurs de sécurité fonctionnent correctement. Placez un objet sur le sol sous la porte et déclenchez la fermeture, la porte doit s'arrêter et remonter automatiquement. Si ce n'est pas le cas, le capteur doit être réajusté ou remplacé.
 
 ---
 
-## Pendant l'hiver — Habitudes à adopter
+## Pendant l'hiver : habitudes à adopter
 
 ### Dégagez la neige au bas de la porte
 
@@ -96,7 +96,7 @@ Après une tempête, dégagez la neige accumulée au bas de la porte avant de l'
 
 ### Évitez de forcer si la porte résiste
 
-Si votre porte résiste à l'ouverture, n'insistez pas. Une résistance inhabituelle est le signe d'un problème mécanique — ressort affaibli, câble tendu, ou glace sous le coupe-froid. Forcer peut aggraver le problème et causer des dommages plus coûteux.
+Si votre porte résiste à l'ouverture, n'insistez pas. Une résistance inhabituelle est le signe d'un problème mécanique, ressort affaibli, câble tendu, ou glace sous le coupe-froid. Forcer peut aggraver le problème et causer des dommages plus coûteux.
 
 ### Vérifiez si le coupe-froid est gelé
 
@@ -112,7 +112,7 @@ Si vous vivez dans une région particulièrement froide, une relubrifiation en j
 
 ---
 
-## Entretien de printemps — Après le dégel
+## Entretien de printemps : après le dégel
 
 Le printemps est aussi une période critique. Les cycles de gel-dégel du mois de mars laissent souvent des dégâts.
 
@@ -137,7 +137,7 @@ Même avec un bon entretien, certains problèmes nécessitent un technicien :
 
 ---
 
-## L'entretien annuel professionnel — vaut-il le coût?
+## L'entretien annuel professionnel, vaut-il le coût?
 
 Un entretien annuel par un technicien coûte entre **80 $ et 150 $** et comprend une inspection complète, une lubrification professionnelle, le réajustement de la tension des ressorts, et le test de tous les dispositifs de sécurité.
 

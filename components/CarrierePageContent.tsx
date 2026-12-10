@@ -31,16 +31,16 @@ const avantages = [
         <path strokeLinecap="round" strokeLinejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" />
       </svg>
     ),
-    desc: "On mise sur une équipe soudée, un climat de confiance et un environnement où tout le monde avance ensemble. Depuis le premier jour, on travaille côte à côte pour offrir le meilleur service à nos clients — et le meilleur milieu de travail à nos employés.",
+    desc: "On mise sur une équipe soudée, un climat de confiance et un environnement où tout le monde avance ensemble. Depuis le premier jour, on travaille côte à côte pour offrir le meilleur service à nos clients, et le meilleur milieu de travail à nos employés.",
   },
 ];
 
 const traits = [
-  "Voir un problème, le régler — Tu es proactif et tu prends des initiatives.",
-  "Penser client avant tout — Tu aimes vraiment aider les gens.",
-  "Aimer apprendre et t'améliorer — Tu apprends vite et tu mets tes nouvelles connaissances en pratique.",
-  "Être motivé et ambitieux — Tu veux toujours progresser et inspirer les autres autour de toi.",
-  "Aimer faire partie d'une équipe gagnante — Tu donnes ton 100 % et tu célèbres les réussites collectives.",
+  "Voir un problème, le régler : tu es proactif et tu prends des initiatives.",
+  "Penser client avant tout : tu aimes vraiment aider les gens.",
+  "Aimer apprendre et t'améliorer : tu apprends vite et tu mets tes nouvelles connaissances en pratique.",
+  "Être motivé et ambitieux : tu veux toujours progresser et inspirer les autres autour de toi.",
+  "Aimer faire partie d'une équipe gagnante : tu donnes ton 100 % et tu célèbres les réussites collectives.",
 ];
 
 const perks = [
@@ -122,7 +122,7 @@ export default function CarrierePageContent() {
             Bâtis ta carrière <span className="text-brand">chez nous</span>
           </h1>
           <p className="reveal d2 text-white/70 text-base md:text-lg leading-relaxed max-w-2xl mx-auto">
-            Rejoins une équipe d&apos;experts passionnés — techniciens, installateurs et gestionnaires — qui contribuent chaque jour à faire grandir une entreprise locale en pleine expansion partout en Estrie et en Montérégie.
+            Rejoins une équipe d&apos;experts passionnés, techniciens, installateurs et gestionnaires, qui contribuent chaque jour à faire grandir une entreprise locale en pleine expansion partout en Estrie et en Montérégie.
           </p>
         </div>
       </section>
@@ -130,7 +130,6 @@ export default function CarrierePageContent() {
       {/* ── 2. UN TRAVAIL VALORISANT ── */}
       <section className="bg-white py-16">
         <div className="max-w-5xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">Ce qu&apos;on offre</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-[#1a1a1a] uppercase text-center mb-12 leading-tight">
             Un travail valorisant
           </h2>
@@ -153,12 +152,11 @@ export default function CarrierePageContent() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
           <div className="flex flex-col md:flex-row items-center gap-10">
             <div className="flex-1 text-center md:text-left">
-              <p className="reveal text-white/70 font-bold text-sm uppercase tracking-widest mb-3">Poste disponible</p>
               <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-white uppercase leading-tight mb-4">
                 Techniciens sur le terrain
               </h2>
               <p className="reveal d2 text-white/80 text-base leading-relaxed">
-                Apprends un vrai métier au sein d&apos;une équipe d&apos;experts. Formation payée, camion de compagnie, outils fournis et carte d&apos;essence — tout pour que tu sois prêt à performer dès le jour 1.
+                Apprends un vrai métier au sein d&apos;une équipe d&apos;experts. Formation payée, camion de compagnie, outils fournis et carte d&apos;essence, tout pour que tu sois prêt à performer dès le jour 1.
               </p>
             </div>
             <div className="grid grid-cols-2 gap-3 shrink-0">
@@ -176,16 +174,15 @@ export default function CarrierePageContent() {
       {/* ── 4. DEVENEZ UN EXPERT ── */}
       <section className="bg-[#f5f5f5] py-16">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">Formation & croissance</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-[#1a1a1a] uppercase text-center mb-8 leading-tight">
             Devenez un expert en portes de garage
           </h2>
           <div className="space-y-5 text-gray-600 text-base leading-relaxed">
-            <p className="reveal d2">Chez nous, on croit qu&apos;un bon technicien, ça se forme. C&apos;est pourquoi on offre une <strong className="text-[#1a1a1a]">formation pratique complète</strong>, directement sur le terrain, pour t&apos;apprendre tout ce qu&apos;il faut — de l&apos;entretien à l&apos;installation, en passant par la relation client et l&apos;utilisation de nos outils technologiques.</p>
-            <p className="reveal d3">Mais on ne t&apos;enseigne pas juste quoi faire : on t&apos;explique <strong className="text-[#1a1a1a]">pourquoi on le fait</strong>. Tu apprendras à comprendre le fonctionnement complet d&apos;une porte de garage — ressorts, câbles, rails, ouvre-portes et systèmes de sécurité — pour pouvoir diagnostiquer et résoudre chaque problème avec précision.</p>
+            <p className="reveal d2">Chez nous, on croit qu&apos;un bon technicien, ça se forme. C&apos;est pourquoi on offre une <strong className="text-[#1a1a1a]">formation pratique complète</strong>, directement sur le terrain, pour t&apos;apprendre tout ce qu&apos;il faut, de l&apos;entretien à l&apos;installation, en passant par la relation client et l&apos;utilisation de nos outils technologiques.</p>
+            <p className="reveal d3">Mais on ne t&apos;enseigne pas juste quoi faire : on t&apos;explique <strong className="text-[#1a1a1a]">pourquoi on le fait</strong>. Tu apprendras à comprendre le fonctionnement complet d&apos;une porte de garage, ressorts, câbles, rails, ouvre-portes et systèmes de sécurité, pour pouvoir diagnostiquer et résoudre chaque problème avec précision.</p>
             <p className="reveal d4">Tu seras accompagné par des techniciens d&apos;expérience qui te guideront pas à pas, jusqu&apos;à ce que tu sois capable d&apos;intervenir seul, avec confiance et professionnalisme.</p>
             <p className="reveal d5">On mise sur un <strong className="text-[#1a1a1a]">apprentissage concret, humain et progressif</strong>, adapté à ton rythme et à ton niveau.</p>
-            <p className="reveal d6">Chez nous, on ne cherche pas juste des employés : on forme des experts. Des gens curieux, travaillants et fiers de bien faire les choses. Et si tu veux avancer, on t&apos;ouvre la voie — vers des postes de <strong className="text-[#1a1a1a]">chef d&apos;équipe, de formateur ou même de gestion de projets</strong>.</p>
+            <p className="reveal d6">Chez nous, on ne cherche pas juste des employés : on forme des experts. Des gens curieux, travaillants et fiers de bien faire les choses. Et si tu veux avancer, on t&apos;ouvre la voie, vers des postes de <strong className="text-[#1a1a1a]">chef d&apos;équipe, de formateur ou même de gestion de projets</strong>.</p>
           </div>
         </div>
       </section>
@@ -193,7 +190,6 @@ export default function CarrierePageContent() {
       {/* ── 5. TU ES FAIT POUR NOUS ── */}
       <section className="bg-[#1a1a1a] py-14">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">Profil recherché</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-white uppercase text-center mb-10 leading-tight">
             Tu es fait pour faire partie de l&apos;équipe si tu :
           </h2>

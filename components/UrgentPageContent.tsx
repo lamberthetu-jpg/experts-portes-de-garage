@@ -76,7 +76,7 @@ export default function UrgentPageContent() {
                 <span className="text-white/80">Réparation urgente</span>
               </nav>
 
-              <div className="inline-flex items-center gap-2 bg-brand/20 border border-brand/40 text-brand rounded-full px-4 py-1.5 text-xs font-bold uppercase tracking-widest mb-5">
+              <div className="inline-flex items-center gap-2 bg-brand/20 border border-brand/40 text-brand rounded-full px-4 py-1.5 text-xs font-bold mb-5">
                 <span className="relative flex h-2 w-2">
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand opacity-75" />
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-brand" />
@@ -89,7 +89,7 @@ export default function UrgentPageContent() {
                 <span className="text-brand">On Arrive Aujourd&apos;hui!</span>
               </h1>
               <p className="text-white/70 text-base md:text-lg mb-8 max-w-xl mx-auto lg:mx-0">
-                Service d&apos;urgence 24/7 — Intervention le jour même en Estrie et Montérégie.
+                Service d&apos;urgence 24/7 : intervention le jour même en Estrie et Montérégie.
               </p>
               <a
                 href={PHONE_HREF}
@@ -108,7 +108,7 @@ export default function UrgentPageContent() {
               )}
             </div>
 
-            {/* Right — booking card */}
+            {/* Right, booking card */}
             <div className="w-full lg:min-w-[380px] lg:w-[380px] shrink-0">
               <div className="relative rounded-2xl overflow-hidden shadow-2xl" style={{background: "linear-gradient(160deg, #1c1c1c 0%, #0d0d0d 100%)"}}>
 
@@ -122,13 +122,8 @@ export default function UrgentPageContent() {
 
                 <div className="relative px-7 pt-7 pb-7">
                   {/* Status pill */}
-                  <div className="inline-flex items-center gap-2 bg-brand/10 border border-brand/20 rounded-full px-3 py-1 mb-5">
-                    <span className="w-1.5 h-1.5 rounded-full bg-brand animate-heartbeat flex-shrink-0" />
-                    <span className="text-brand text-[10px] font-bold uppercase tracking-widest">Service rapide — Disponible maintenant</span>
-                  </div>
 
                   {/* Headline */}
-                  <p className="text-white/40 text-xs font-bold uppercase tracking-widest mb-1">Intervention rapide</p>
                   <h3 className="font-heading text-white text-2xl uppercase leading-tight mb-6">
                     Réservez votre<br />
                     <span className="text-brand">service</span>
@@ -173,7 +168,7 @@ export default function UrgentPageContent() {
 
                   {/* Body text */}
                   <p className="text-white/50 text-sm leading-relaxed mb-6">
-                    Choisissez le moment qui vous convient — je me déplace chez vous rapidement.
+                    Choisissez le moment qui vous convient, on se déplace chez vous rapidement.
                   </p>
 
                   {/* CTA */}
@@ -197,7 +192,6 @@ export default function UrgentPageContent() {
       {/* ── 2. POURQUOI NOUS ── */}
       <section className="bg-white py-14">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">Pourquoi nous choisir</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-[#1a1a1a] uppercase text-center mb-10 leading-tight">
             Notre engagement envers vous
           </h2>
@@ -219,7 +213,6 @@ export default function UrgentPageContent() {
       {/* ── 3. PROBLÈMES QU'ON RÉPARE ── */}
       <section className="bg-[#f5f5f5] py-14">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">Nos interventions</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-[#1a1a1a] uppercase text-center mb-8 leading-tight">
             Problèmes qu&apos;on répare
           </h2>
@@ -245,7 +238,6 @@ export default function UrgentPageContent() {
       {/* ── 4. COMMENT ÇA MARCHE ── */}
       <section className="bg-white py-14">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">Simple et rapide</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-[#1a1a1a] uppercase text-center mb-10 leading-tight">
             Comment ça marche
           </h2>
@@ -266,7 +258,6 @@ export default function UrgentPageContent() {
       {/* ── 4b. COMBIEN CA COUTE ── */}
       <section className="bg-[#f5f5f5] py-14">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2 text-center">Prix clairs</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-[#1a1a1a] uppercase text-center mb-8 leading-tight">
             Combien ça coûte
           </h2>
@@ -307,7 +298,6 @@ export default function UrgentPageContent() {
       {/* ── 5. ZONES DESSERVIES ── */}
       <section className="bg-brand py-10">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 text-center">
-          <p className="reveal text-white/80 text-sm font-bold uppercase tracking-widest mb-2">Zone de service</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-white uppercase leading-tight mb-3">Zones desservies</h2>
           <div className="reveal-scale d2 inline-flex items-center gap-3 bg-white/15 border border-white/30 rounded-2xl px-6 py-4 mt-2">
             <svg className="w-6 h-6 text-white flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
@@ -323,7 +313,6 @@ export default function UrgentPageContent() {
       {/* ── 6. CONTACT PRINCIPAL ── */}
       <section className="bg-white py-16">
         <div className="max-w-2xl mx-auto px-4 sm:px-6 text-center">
-          <p className="reveal text-brand font-bold text-sm uppercase tracking-widest mb-2">Contactez-nous</p>
           <h2 className="reveal d1 font-heading text-2xl md:text-3xl text-[#1a1a1a] uppercase mb-8 leading-tight">On est là pour vous</h2>
           <a href={PHONE_HREF} data-cta="contact" className="reveal d2 block font-heading text-4xl md:text-5xl text-brand uppercase mb-2 hover:text-brand-dark transition-colors">
             {PHONE_DISPLAY}

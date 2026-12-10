@@ -14,7 +14,7 @@ const URL_PAGE = "/urgence-porte-de-garage-nuit";
 const TITRE = "Urgence porte de garage 24 h sur 24 | Granby et environs";
 const DESCRIPTION =
   `Porte de garage bloquée, de jour comme de nuit, à Granby et 45 km autour? Je réponds ` +
-  `24 h sur 24 et je me déplace. Appelez le ${PHONE_DISPLAY}.`;
+  `24 h sur 24 et on se déplace. Appelez le ${PHONE_DISPLAY}.`;
 
 export const metadata: Metadata = {
   title: TITRE,

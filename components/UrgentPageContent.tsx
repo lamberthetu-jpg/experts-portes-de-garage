@@ -344,7 +344,7 @@ export default function UrgentPageContent() {
 
       {/* ── BARRE D APPEL MOBILE ── */}
       <div className="h-28 md:hidden" aria-hidden="true" />
-      <div className="pointer-events-none fixed inset-x-0 bottom-0 z-50 md:hidden">
+      <div data-barre-page className="pointer-events-none fixed inset-x-0 bottom-0 z-50 md:hidden">
         {/* Aucun degrade derriere le bouton. Le `from-black/30` d avant
             etait pense pour le hero sombre : sur les sections blanches il
             devenait un rectangle gris sale sur toute la largeur, avec un

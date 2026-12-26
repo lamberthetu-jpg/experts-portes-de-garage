@@ -30,25 +30,35 @@ export default function Header() {
 
   return (
     <header className="bg-white shadow-sm sticky top-0 z-50">
-      {/* Top info bar */}
-      <div className="hidden lg:block bg-brand text-white">
-        <div className="max-w-7xl mx-auto px-6 py-1.5 flex items-center justify-between text-xs font-medium">
-          <span>Service d&apos;urgence 24/7 : Granby &amp; régions</span>
-          <a href={PHONE_HREF} data-cta="barre_urgence" className="hover:underline font-bold">
+      {/* Barre d'urgence : visible au cell aussi, c'est là qu'arrivent les urgences */}
+      <div className="bg-brand text-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-1.5 flex items-center justify-between gap-3 text-xs font-medium">
+          <span className="lg:hidden whitespace-nowrap">Urgence 24/7 · Granby &amp; environs</span>
+          <span className="hidden lg:inline">Service d&apos;urgence 24/7 : Granby &amp; régions</span>
+          <a href={PHONE_HREF} data-cta="barre_urgence" className="hover:underline font-bold whitespace-nowrap">
             {PHONE_DISPLAY}
           </a>
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 h-28 flex items-center justify-between">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 lg:h-28 flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="shrink-0">
+          {/* Au cell : le logo détouré, sans marges, pour rester lisible dans 64 px */}
+          <Image
+            src="/images/logo-experts-detoure.png"
+            alt="Experts Portes de Garage"
+            width={448}
+            height={152}
+            className="h-11 w-auto lg:hidden"
+            loading="eager"
+          />
           <Image
             src="/images/logo_experts.png"
             alt="Experts Portes de Garage"
             width={320}
             height={100}
-            className="h-24 w-auto object-contain"
+            className="hidden lg:block h-24 w-auto object-contain"
             priority
           />
         </Link>
@@ -118,14 +128,18 @@ export default function Header() {
           <a
             href={PHONE_HREF}
             data-cta="entete"
-            className="inline-flex lg:hidden items-center bg-brand text-white text-sm font-bold px-4 py-2 rounded-lg hover:bg-brand-dark transition-colors"
+            className="inline-flex lg:hidden items-center gap-2 h-11 bg-brand text-white text-sm font-bold px-4 rounded-lg hover:bg-brand-dark transition-colors"
           >
-            {PHONE_DISPLAY}
+            <svg className="w-4 h-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5} aria-hidden="true">
+              <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+            </svg>
+            Appeler
           </a>
           <button
-            className="lg:hidden p-2 text-brand"
+            className="lg:hidden h-11 w-11 flex items-center justify-center text-brand"
             onClick={() => setMobileOpen((o) => !o)}
             aria-label="Menu"
+            aria-expanded={mobileOpen}
           >
             {mobileOpen ? (
               <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">

@@ -104,7 +104,7 @@ export default function UrgenceNuitPage() {
       </section>
 
       {/* ── Barre d'appel collée en bas, sur cellulaire ── */}
-      <div className="fixed inset-x-0 bottom-0 z-40 p-3 md:hidden">
+      <div data-barre-page className="fixed inset-x-0 bottom-0 z-40 p-3 md:hidden">
         <BoutonAppel cta="barre-mobile" className="py-4" />
       </div>
     </>

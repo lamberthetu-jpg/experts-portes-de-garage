@@ -72,8 +72,10 @@ export default function ChatBot() {
           avait l'air d'un rectangle colle au bouton. La marge absorbe
           aussi le translateY(10px) que l'animation laisse parfois en
           place quand elle ne demarre jamais (onglet en arriere-plan). */}
+      {/* Sur grand écran seulement : au cell, elle recouvrait les boutons
+          d'appel du 1er écran. Le bouton rond reste là pour ouvrir le chat. */}
       {bubble && !open && (
-        <div className="epg-chat fixed bottom-[6.5rem] right-5 z-50 w-[260px] bg-white rounded-2xl shadow-xl shadow-black/10 ring-1 ring-black/5 animate-fade-in-up overflow-hidden">
+        <div className="epg-chat hidden lg:block fixed bottom-[6.5rem] right-5 z-50 w-[260px] bg-white rounded-2xl shadow-xl shadow-black/10 ring-1 ring-black/5 animate-fade-in-up overflow-hidden">
           <button
             type="button"
             onClick={() => setBubble(false)}

@@ -155,7 +155,7 @@ export default function DepannagePage() {
 
       {/* ── Barre d'appel mobile (identique à la version A) ── */}
       <div className="h-28 md:hidden" aria-hidden="true" />
-      <div className="pointer-events-none fixed inset-x-0 bottom-0 z-50 md:hidden">
+      <div data-barre-page className="pointer-events-none fixed inset-x-0 bottom-0 z-50 md:hidden">
         <div className="px-4 pb-[calc(env(safe-area-inset-bottom)+0.85rem)] pt-3">
           <a
             href={PHONE_HREF}

@@ -2,6 +2,7 @@ import Image from "next/image";
 import PlanifierButton from "@/components/PlanifierButton";
 import { PHONE_DISPLAY, PHONE_HREF, RBQ_TEXTE } from "@/lib/config";
 import LicenceRbq from "@/components/LicenceRbq";
+import PastilleAvis from "@/components/PastilleAvis";
 
 export default function HeroSection() {
   const services = [
@@ -11,6 +12,33 @@ export default function HeroSection() {
     "Ouvre-porte motorisé",
     "Remplacement de porte",
   ];
+
+  // Les trois atouts : avant les boutons sur grand écran, après au cell,
+  // pour que les boutons d'appel et les preuves tiennent dans le 1er écran.
+  const atouts = (
+    <>
+      <span className="flex items-center gap-2 text-sm text-gray-500 font-medium">
+        <svg className="w-4 h-4 text-brand flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+          <path strokeLinecap="round" strokeLinejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+          <path strokeLinecap="round" strokeLinejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+        </svg>
+        Entreprise locale
+      </span>
+      <span className="flex items-center gap-2 text-sm text-gray-500 font-medium">
+        <svg className="w-4 h-4 text-brand flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+          <path strokeLinecap="round" strokeLinejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
+          <path strokeLinecap="round" strokeLinejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+        </svg>
+        Techniciens spécialisés
+      </span>
+      <span className="flex items-center gap-2 text-sm text-gray-500 font-medium">
+        <svg className="w-4 h-4 text-brand flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+          <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+        Travail transparent
+      </span>
+    </>
+  );
 
   return (
     <section className="relative overflow-hidden">
@@ -34,46 +62,27 @@ export default function HeroSection() {
       {/* Red accent top */}
       <div className="absolute top-0 left-0 right-0 h-1 bg-brand z-10" />
 
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-16 pb-0 md:pt-24 md:pb-0">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-6 pb-0 md:pt-24 md:pb-0">
         <div className="flex flex-col lg:flex-row lg:items-end gap-8 lg:gap-10">
 
           {/* LEFT : text */}
           <div
-            className="flex-1 text-center lg:text-left pb-16 hero-fade-in"
+            className="flex-1 text-center lg:text-left pb-8 md:pb-16 hero-fade-in"
           >
             {/* Headline */}
-            <h1 className="font-heading text-4xl md:text-5xl lg:text-[3.5rem] text-[#1a1a1a] uppercase leading-tight mb-5">
+            <h1 className="font-heading text-[2rem] sm:text-4xl md:text-5xl lg:text-[3.5rem] text-[#1a1a1a] uppercase leading-tight mb-3 md:mb-5">
               Réparation de portes de garage{" "}
               <span className="text-brand">à Granby et environs</span>
             </h1>
 
-            <p className="text-gray-500 text-lg leading-relaxed mb-8 max-w-lg mx-auto lg:mx-0">
+            <p className="text-gray-500 text-base md:text-lg leading-relaxed mb-5 md:mb-8 max-w-lg mx-auto lg:mx-0">
               Une entreprise locale spécialisée en portes de garage, basée en Estrie et Montérégie.{" "}
               <strong className="text-[#1a1a1a]">On intervient directement chez vous, avec soin et transparence.</strong>
             </p>
 
-            {/* Who we are row */}
-            <div className="flex flex-wrap justify-center lg:justify-start gap-x-6 gap-y-3 mb-10">
-              <span className="flex items-center gap-2 text-sm text-gray-500 font-medium">
-                <svg className="w-4 h-4 text-brand flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                </svg>
-                Entreprise locale
-              </span>
-              <span className="flex items-center gap-2 text-sm text-gray-500 font-medium">
-                <svg className="w-4 h-4 text-brand flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" />
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
-                </svg>
-                Techniciens spécialisés
-              </span>
-              <span className="flex items-center gap-2 text-sm text-gray-500 font-medium">
-                <svg className="w-4 h-4 text-brand flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
-                Travail transparent
-              </span>
+            {/* Who we are row (grand écran) */}
+            <div className="hidden md:flex flex-wrap justify-center lg:justify-start gap-x-6 gap-y-3 mb-10">
+              {atouts}
             </div>
 
             {/* CTAs */}
@@ -91,11 +100,15 @@ export default function HeroSection() {
                 {PHONE_DISPLAY}
               </a>
             </div>
-            {RBQ_TEXTE && (
-              <div className="mt-4 flex justify-center lg:justify-start">
-                <LicenceRbq ton="clair" />
-              </div>
-            )}
+            <div className="mt-4 flex flex-wrap items-center justify-center lg:justify-start gap-2">
+              {RBQ_TEXTE && <LicenceRbq ton="clair" />}
+              <PastilleAvis />
+            </div>
+
+            {/* Who we are row (cell) */}
+            <div className="mt-5 flex md:hidden flex-col items-center gap-y-2">
+              {atouts}
+            </div>
           </div>
 
           {/* RIGHT : services card */}

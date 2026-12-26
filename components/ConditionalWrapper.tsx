@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import dynamic from "next/dynamic";
 import Footer from "./Footer";
+import BarreActionsMobile from "./BarreActionsMobile";
 
 const ChatBot = dynamic(() => import("./ChatBot"), { ssr: false });
 
@@ -14,6 +15,8 @@ const HIDDEN_ON: string[] = [
   "/avis",
 ];
 const HIDDEN_PREFIXES = ["/dicter", "/admin"];
+/** Pas de barre d'appel du bas ici : le configurateur a son propre parcours, le coupe-froid sa propre réservation. */
+const SANS_BARRE_PREFIXES = ["/configurateur-porte-de-garage", "/remplacement-coupe-froid-porte-de-garage"];
 
 export default function ConditionalWrapper() {
   const pathname = usePathname();
@@ -22,6 +25,7 @@ export default function ConditionalWrapper() {
   return (
     <>
       <Footer />
+      {!SANS_BARRE_PREFIXES.some((prefix) => pathname.startsWith(prefix)) && <BarreActionsMobile />}
       <ChatBot />
     </>
   );

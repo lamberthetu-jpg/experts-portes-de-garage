@@ -19,7 +19,7 @@ export default function AvisGoogle() {
   const cartes = avis.filter((a) => a.texte);
 
   return (
-    <section className="overflow-hidden border-y border-gray-100 bg-white">
+    <section id="avis" className="scroll-mt-24 overflow-hidden border-y border-gray-100 bg-white lg:scroll-mt-36">
       <div className="mx-auto max-w-5xl px-5 pt-16 sm:pt-20">
         <h2 className="font-heading text-3xl uppercase sm:text-4xl">Ce que mes clients en disent</h2>
         <p className="mt-2 text-gray-600">

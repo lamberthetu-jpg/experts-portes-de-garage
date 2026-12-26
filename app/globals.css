@@ -327,3 +327,15 @@ input[type="time"]::-webkit-calendar-picker-indicator:hover {
 @media (prefers-reduced-motion: reduce) {
   .etoile { animation: none; }
 }
+
+/* Barre d'appel du bas, au cell (components/BarreActionsMobile.tsx).
+   La bulle du chat monte au-dessus. Sur une page qui a déjà sa propre barre
+   d'appel (marquée data-barre-page : urgence, dépannage, villes), la barre
+   générale se cache pour ne jamais en avoir deux. */
+@media (max-width: 1023px) {
+  body:has(.epg-barre-bas) .epg-chat { margin-bottom: 4.25rem; }
+}
+@media (max-width: 767px) {
+  body:has([data-barre-page]) .epg-barre-bas { display: none; }
+  body:has([data-barre-page]) .epg-chat { margin-bottom: 5.75rem; }
+}
